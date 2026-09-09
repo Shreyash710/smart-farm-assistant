@@ -1,0 +1,54 @@
+{
+  "crop": "rice",
+  "image": "rice_00287.jpg",
+  "image_quality": {
+    "acceptable": true,
+    "brightness": 153.09,
+    "contrast": 39.2,
+    "sharpness_proxy": 104.66,
+    "problems": []
+  },
+  "vision": {
+    "disease": {
+      "class": "Healthy",
+      "confidence": 0.919305,
+      "status": "CONFIDENT"
+    },
+    "nutrient": {
+      "class": "Nitrogen Deficiency",
+      "confidence": 0.935722,
+      "status": "CONFIDENT"
+    },
+    "pests": [],
+    "pest_count": 0
+  },
+  "sensors": {
+    "soil_moisture_pct": 24.0,
+    "air_temperature_c": 34.2,
+    "relative_humidity_pct": 81.0,
+    "soil_temperature_c": 29.1,
+    "soil_ph": 6.4,
+    "soil_ec_ms_cm": 0.82
+  },
+  "environmental_risk": {
+    "water_stress": 35.2,
+    "heat_stress": 42.0,
+    "waterlogging": 0.0,
+    "overall_risk": 30.6,
+    "fungal_environment": "elevated"
+  },
+  "diagnostic_attention": {
+    "disease": 0.0,
+    "nutrient": 20.0,
+    "pest": 0.0,
+    "combined": 30.8
+  },
+  "overall_risk": {
+    "score": 30.6,
+    "level": "LOW"
+  },
+  "warnings": [],
+  "recommendation": "Verify the suspected nutrient deficiency with field observations or soil/plant testing before applying fertilizer.",
+  "prototype_disclaimer": "This is an engineering prototype. Model confidence indicates classifier certainty, not disease severity, nutrient severity, pest population, or crop-loss risk. Overall risk is a prototype operational-priority score based on environmental heuristics and detected findings.",
+  "sensor_source": "manual"
+}

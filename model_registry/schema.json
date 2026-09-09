@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "required": [
+    "model_name",
+    "model_version",
+    "model_type",
+    "crop",
+    "task",
+    "classes",
+    "checkpoint_path",
+    "dataset_name",
+    "dataset_version",
+    "training_date",
+    "framework",
+    "framework_version",
+    "metrics",
+    "inference_defaults",
+    "status",
+    "notes"
+  ],
+  "properties": {
+    "model_name": {"type": "string"},
+    "model_version": {"type": ["string", "null"]},
+    "classes": {"type": "array", "items": {"type": "string"}},
+    "metrics": {"type": "object"}
+  }
+}

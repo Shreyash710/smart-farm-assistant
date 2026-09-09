@@ -1,0 +1,28 @@
+project:
+  id: SIH26180
+  name: Edge-AI Smart Farming Assistant
+  version: 0.1.0
+
+mvp:
+  primary_crop: tomato
+  secondary_crop: cotton
+  vision_classes:
+    - healthy
+    - early_blight
+    - late_blight
+    - bacterial_spot
+    - leaf_mold
+    - nutrient_stress
+  sensors:
+    - soil_moisture_pct
+    - air_temperature_c
+    - relative_humidity_pct
+    - soil_temperature_c
+    - soil_ph
+    - soil_ec_ms_cm
+  risk_modules:
+    - water_stress
+    - heat_stress
+    - waterlogging
+  offline_first: true
+  edge_target: "Qualcomm platform — exact dev kit TBD"

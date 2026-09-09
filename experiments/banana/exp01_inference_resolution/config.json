@@ -1,0 +1,8 @@
+{
+  "experiment": "exp01_inference_resolution",
+  "status": "historical",
+  "training": false,
+  "production_checkpoint": "models/multi_crop_pest/banana/best.pt",
+  "dataset_version": "banana_pest_v1",
+  "note": "Historical frozen-checkpoint resolution results are preserved in the existing Phase 4 reports."
+}

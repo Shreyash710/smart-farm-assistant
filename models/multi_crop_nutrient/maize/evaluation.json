@@ -1,0 +1,53 @@
+{
+  "accuracy": 0.972972972972973,
+  "macro_f1": 0.9650000000000001,
+  "correct": 72,
+  "incorrect": 2,
+  "mean_correct_confidence": 0.962761904216475,
+  "mean_incorrect_confidence": 0.6003774404525757,
+  "classification_report": "                       precision    recall  f1-score   support\n\n              Healthy     1.0000    1.0000    1.0000        12\n Magnesium Deficiency     0.9048    1.0000    0.9500        19\n  Nitrogen Deficiency     1.0000    1.0000    1.0000        16\nPhosphorus Deficiency     1.0000    1.0000    1.0000        18\n Potassium Deficiency     1.0000    0.7778    0.8750         9\n\n             accuracy                         0.9730        74\n            macro avg     0.9810    0.9556    0.9650        74\n         weighted avg     0.9755    0.9730    0.9720        74\n",
+  "confusion_matrix": [
+    [
+      12,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      19,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      16,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      18,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      7
+    ]
+  ],
+  "classes": [
+    "Healthy",
+    "Magnesium Deficiency",
+    "Nitrogen Deficiency",
+    "Phosphorus Deficiency",
+    "Potassium Deficiency"
+  ]
+}

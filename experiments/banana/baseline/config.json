@@ -1,0 +1,11 @@
+{
+  "model_name": "banana-pest",
+  "model_version": "1.0.0",
+  "checkpoint_identifier": "models/multi_crop_pest/banana/best.pt",
+  "dataset_name": null,
+  "dataset_version": null,
+  "seed": null,
+  "split": "test",
+  "images": 11,
+  "instances": 227
+}

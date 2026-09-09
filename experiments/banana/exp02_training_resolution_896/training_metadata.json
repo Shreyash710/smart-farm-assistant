@@ -1,0 +1,18 @@
+{
+  "experiment": "exp01_resolution",
+  "status": "trained",
+  "run_directory": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project.worktrees\\end-to-end-scan-contract-testing\\experiments\\banana\\exp01_resolution\\run\\yolo11n_896",
+  "checkpoint_identifier": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project.worktrees\\end-to-end-scan-contract-testing\\experiments\\banana\\exp01_resolution\\run\\yolo11n_896\\weights\\best.pt",
+  "checkpoint_sha256": "87a6899f5fb8a108fbce96533d0d9fca04f9d3935df47ee09c2721957eaccd12",
+  "dataset_version": "banana_pest_v1",
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "vram_total_bytes": 4294443008,
+  "peak_memory_allocated_bytes": 1412452864,
+  "peak_memory_reserved_bytes": 1784676352,
+  "training_seconds": 1205.49,
+  "batch": 4,
+  "imgsz": 896,
+  "epochs_requested": 80,
+  "best_checkpoint_exists": true
+}

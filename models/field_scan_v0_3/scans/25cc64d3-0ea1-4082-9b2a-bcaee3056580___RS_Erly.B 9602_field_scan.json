@@ -1,0 +1,56 @@
+{
+  "image": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project\\data\\tomato\\splits\\test\\Tomato___Early_blight\\25cc64d3-0ea1-4082-9b2a-bcaee3056580___RS_Erly.B 9602.JPG",
+  "crop": "tomato",
+  "image_quality": {
+    "acceptable": true,
+    "brightness": 98.8,
+    "contrast": 43.64,
+    "sharpness_proxy": 2833.26,
+    "problems": []
+  },
+  "vision": {
+    "disease": {
+      "class": "Tomato___Late_blight",
+      "confidence": 0.714686,
+      "status": "UNCERTAIN"
+    },
+    "nutrient": {
+      "class": "Magnesium Deficiency",
+      "confidence": 0.998996,
+      "status": "CONFIDENT"
+    },
+    "pests": [],
+    "pest_count": 0
+  },
+  "sensors": {
+    "soil_moisture_pct": 24.0,
+    "air_temperature_c": 34.2,
+    "relative_humidity_pct": 81.0,
+    "soil_temperature_c": 29.1,
+    "soil_ph": 6.4,
+    "soil_ec_ms_cm": 0.82
+  },
+  "environmental_risk": {
+    "water_stress": 35.2,
+    "heat_stress": 42.0,
+    "waterlogging": 0.0,
+    "overall_risk": 30.5,
+    "fungal_environment": "elevated"
+  },
+  "evidence_summary": {
+    "disease_evidence": 50.0,
+    "nutrient_evidence": 99.9,
+    "pest_evidence": 0.0,
+    "environmental_risk": 30.5
+  },
+  "overall_risk": {
+    "score": 42.2,
+    "level": "MODERATE"
+  },
+  "warnings": [
+    "Disease prediction is uncertain."
+  ],
+  "recommendation": "Retake a closer, well-lit image of the affected plant or leaf before making a targeted intervention.",
+  "prototype_disclaimer": "This is an engineering prototype. Vision confidence is not equivalent to disease severity or agronomic risk. Environmental risk uses prototype heuristic rules.",
+  "sensor_source": "manual"
+}

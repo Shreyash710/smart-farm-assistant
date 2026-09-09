@@ -1,0 +1,19 @@
+{
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "classification_report": "                              precision    recall  f1-score   support\n\nPepper_bell___Bacterial_spot     1.0000    1.0000    1.0000       151\n       Pepper_bell___healthy     1.0000    1.0000    1.0000       223\n\n                    accuracy                         1.0000       374\n                   macro avg     1.0000    1.0000    1.0000       374\n                weighted avg     1.0000    1.0000    1.0000       374\n",
+  "confusion_matrix": [
+    [
+      151,
+      0
+    ],
+    [
+      0,
+      223
+    ]
+  ],
+  "correct": 374,
+  "incorrect": 0,
+  "mean_correct_confidence": 0.9994850792986824,
+  "mean_incorrect_confidence": null
+}

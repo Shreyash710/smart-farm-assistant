@@ -1,0 +1,8 @@
+{
+  "experiment": "exp03_small_object",
+  "status": "deferred",
+  "strategy": "tiling_or_crop_inference",
+  "reason": "The existing production scan pipeline accepts one full image and has no tiling contract; an elaborate unvalidated tiler would confound this phase.",
+  "dataset_version": "banana_pest_v1",
+  "checkpoint_identifier": "models/multi_crop_pest/banana/best.pt"
+}

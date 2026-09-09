@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Neutral surface ramp */
+    --background: 40 30% 98%;
+    --foreground: 150 25% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 25% 12%;
+
+    /* Primary — deep agricultural green */
+    --primary: 142 45% 28%;
+    --primary-foreground: 40 30% 98%;
+
+    /* Secondary — warm earth */
+    --secondary: 38 22% 92%;
+    --secondary-foreground: 150 25% 18%;
+
+    /* Accent — leaf green */
+    --accent: 142 40% 45%;
+    --accent-foreground: 40 30% 98%;
+
+    --muted: 40 14% 90%;
+    --muted-foreground: 150 10% 40%;
+
+    /* Semantic ramps */
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 40 30% 98%;
+
+    --success: 142 50% 35%;
+    --success-foreground: 40 30% 98%;
+
+    --warning: 38 80% 45%;
+    --warning-foreground: 40 30% 10%;
+
+    --border: 40 14% 86%;
+    --input: 40 14% 84%;
+    --ring: 142 45% 28%;
+
+    --radius: 0.75rem;
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Sora', 'Inter', system-ui, sans-serif;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted));
+    border-radius: 9999px;
+    border: 2px solid hsl(var(--background));
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground) / 0.4);
+  }
+}
+
+@layer components {
+  .shimmer-bg {
+    position: relative;
+    overflow: hidden;
+  }
+  .shimmer-bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(
+      90deg,
+      transparent,
+      hsl(var(--muted-foreground) / 0.08),
+      transparent
+    );
+    animation: shimmer 1.8s infinite;
+  }
+}

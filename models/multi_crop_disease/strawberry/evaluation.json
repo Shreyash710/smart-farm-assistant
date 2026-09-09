@@ -1,0 +1,19 @@
+{
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "classification_report": "                          precision    recall  f1-score   support\n\nStrawberry___Leaf_scorch     1.0000    1.0000    1.0000       167\n    Strawberry___healthy     1.0000    1.0000    1.0000        69\n\n                accuracy                         1.0000       236\n               macro avg     1.0000    1.0000    1.0000       236\n            weighted avg     1.0000    1.0000    1.0000       236\n",
+  "confusion_matrix": [
+    [
+      167,
+      0
+    ],
+    [
+      0,
+      69
+    ]
+  ],
+  "correct": 236,
+  "incorrect": 0,
+  "mean_correct_confidence": 0.9978617328708455,
+  "mean_incorrect_confidence": null
+}

@@ -1,0 +1,35 @@
+{
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "classification_report": "                                          precision    recall  f1-score   support\n\n                       Grape___Black_rot     1.0000    1.0000    1.0000       177\n              Grape___Esca_Black_Measles     1.0000    1.0000    1.0000       208\nGrape___Leaf_blight_Isariopsis_Leaf_Spot     1.0000    1.0000    1.0000       162\n                         Grape___healthy     1.0000    1.0000    1.0000        64\n\n                                accuracy                         1.0000       611\n                               macro avg     1.0000    1.0000    1.0000       611\n                            weighted avg     1.0000    1.0000    1.0000       611\n",
+  "confusion_matrix": [
+    [
+      177,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      208,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      162,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      64
+    ]
+  ],
+  "correct": 611,
+  "incorrect": 0,
+  "mean_correct_confidence": 0.9986979868720284,
+  "mean_incorrect_confidence": null
+}

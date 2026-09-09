@@ -1,0 +1,25 @@
+{
+  "accuracy": 0.9197080291970803,
+  "macro_f1": 0.7999469003053232,
+  "correct": 126,
+  "incorrect": 11,
+  "mean_correct_confidence": 0.9400089808872768,
+  "mean_incorrect_confidence": 0.837826284495267,
+  "classification_report": "                     precision    recall  f1-score   support\n\n            Healthy     0.9587    0.9508    0.9547       122\nLow-Iron Deficiency     0.6250    0.6667    0.6452        15\n\n           accuracy                         0.9197       137\n          macro avg     0.7918    0.8087    0.7999       137\n       weighted avg     0.9221    0.9197    0.9208       137\n",
+  "confusion_matrix": [
+    [
+      116,
+      6
+    ],
+    [
+      5,
+      10
+    ]
+  ],
+  "classes": [
+    "Healthy",
+    "Low-Iron Deficiency"
+  ],
+  "training_version": "v2",
+  "training_strategy": "WeightedRandomSampler"
+}

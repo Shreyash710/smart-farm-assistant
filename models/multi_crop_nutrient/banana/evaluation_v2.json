@@ -1,0 +1,101 @@
+{
+  "accuracy": 0.39791937581274384,
+  "macro_f1": 0.4081356691379171,
+  "correct": 306,
+  "incorrect": 463,
+  "mean_correct_confidence": 0.5554615719840418,
+  "mean_incorrect_confidence": 0.458707282307596,
+  "classification_report": "                      precision    recall  f1-score   support\n\n    Boron Deficiency     0.4182    0.8519    0.5610        27\n  Calcium Deficiency     0.3352    0.5495    0.4164       111\n             Healthy     0.8286    0.2458    0.3791       236\n     Iron Deficiency     0.1193    0.5652    0.1970        23\nMagnesium Deficiency     0.2584    0.6053    0.3622        38\nPotassium Deficiency     0.4935    0.7037    0.5802        54\n  Sulphur Deficiency     0.6316    0.2069    0.3117       174\n     Zinc Deficiency     0.4154    0.5094    0.4576       106\n\n            accuracy                         0.3979       769\n           macro avg     0.4375    0.5297    0.4081       769\n        weighted avg     0.5685    0.3979    0.3943       769\n",
+  "confusion_matrix": [
+    [
+      23,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      8,
+      61,
+      3,
+      8,
+      16,
+      4,
+      2,
+      9
+    ],
+    [
+      12,
+      67,
+      58,
+      19,
+      9,
+      24,
+      12,
+      35
+    ],
+    [
+      1,
+      2,
+      0,
+      13,
+      1,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      6,
+      0,
+      4,
+      23,
+      1,
+      0,
+      3
+    ],
+    [
+      2,
+      3,
+      0,
+      3,
+      6,
+      38,
+      1,
+      1
+    ],
+    [
+      6,
+      21,
+      8,
+      43,
+      26,
+      8,
+      36,
+      26
+    ],
+    [
+      2,
+      21,
+      1,
+      17,
+      7,
+      0,
+      4,
+      54
+    ]
+  ],
+  "classes": [
+    "Boron Deficiency",
+    "Calcium Deficiency",
+    "Healthy",
+    "Iron Deficiency",
+    "Magnesium Deficiency",
+    "Potassium Deficiency",
+    "Sulphur Deficiency",
+    "Zinc Deficiency"
+  ]
+}

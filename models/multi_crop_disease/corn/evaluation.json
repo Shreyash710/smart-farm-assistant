@@ -1,0 +1,35 @@
+{
+  "accuracy": 0.9862542955326461,
+  "macro_f1": 0.9819727119558347,
+  "classification_report": "                                            precision    recall  f1-score   support\n\nCorn___Cercospora_leaf_spot_Gray_leaf_spot     1.0000    0.9231    0.9600        78\n                        Corn___Common_rust     0.9945    1.0000    0.9972       180\n               Corn___Northern_Leaf_Blight     0.9608    0.9866    0.9735       149\n                            Corn___healthy     0.9943    1.0000    0.9972       175\n\n                                  accuracy                         0.9863       582\n                                 macro avg     0.9874    0.9774    0.9820       582\n                              weighted avg     0.9865    0.9863    0.9861       582\n",
+  "confusion_matrix": [
+    [
+      72,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      180,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      147,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      175
+    ]
+  ],
+  "correct": 574,
+  "incorrect": 8,
+  "mean_correct_confidence": 0.9928909397914435,
+  "mean_incorrect_confidence": 0.8687958419322968
+}

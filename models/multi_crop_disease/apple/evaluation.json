@@ -1,0 +1,35 @@
+{
+  "accuracy": 0.9937369519832986,
+  "macro_f1": 0.9912614343146839,
+  "classification_report": "                          precision    recall  f1-score   support\n\n      Apple___Apple_scab     0.9794    1.0000    0.9896        95\n       Apple___Black_rot     1.0000    0.9787    0.9892        94\nApple___Cedar_apple_rust     0.9767    1.0000    0.9882        42\n         Apple___healthy     1.0000    0.9960    0.9980       248\n\n                accuracy                         0.9937       479\n               macro avg     0.9890    0.9937    0.9913       479\n            weighted avg     0.9939    0.9937    0.9937       479\n",
+  "confusion_matrix": [
+    [
+      95,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      92,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      42,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      247
+    ]
+  ],
+  "correct": 476,
+  "incorrect": 3,
+  "mean_correct_confidence": 0.9957777250464223,
+  "mean_incorrect_confidence": 0.5864599347114563
+}

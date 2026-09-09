@@ -1,0 +1,26 @@
+{
+  "model_name": "banana-pest",
+  "model_version": "1.0.0",
+  "model_type": "YOLO",
+  "crop": "banana",
+  "task": "object_detection",
+  "classes": ["Aphid", "Lacewing", "Leaf Caterpillar"],
+  "checkpoint_path": "models/multi_crop_pest/banana/best.pt",
+  "dataset_name": null,
+  "dataset_version": null,
+  "training_date": null,
+  "framework": "ultralytics",
+  "framework_version": null,
+  "metrics": {
+    "images": 11,
+    "instances": 227,
+    "precision": 0.753271071,
+    "recall": 0.5139579685,
+    "map50": 0.4728877567,
+    "map50_95": 0.1987373719,
+    "per_class": null
+  },
+  "inference_defaults": {"confidence": 0.7},
+  "status": "baseline",
+  "notes": "Measured baseline supplied by the project; no checkpoint changes made."
+}

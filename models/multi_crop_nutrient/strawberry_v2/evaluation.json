@@ -1,0 +1,31 @@
+{
+  "accuracy": 0.922077922077922,
+  "macro_f1": 0.8912999855773149,
+  "correct": 142,
+  "incorrect": 12,
+  "mean_correct_confidence": 0.9793291734138005,
+  "mean_incorrect_confidence": 0.7797119542956352,
+  "classification_report": "                    precision    recall  f1-score   support\n\nCalcium Deficiency     0.9747    1.0000    0.9872        77\n   Iron Deficiency     0.8077    1.0000    0.8936        42\n         Potassium     1.0000    0.6571    0.7931        35\n\n          accuracy                         0.9221       154\n         macro avg     0.9275    0.8857    0.8913       154\n      weighted avg     0.9349    0.9221    0.9176       154\n",
+  "confusion_matrix": [
+    [
+      77,
+      0,
+      0
+    ],
+    [
+      0,
+      42,
+      0
+    ],
+    [
+      2,
+      10,
+      23
+    ]
+  ],
+  "classes": [
+    "Calcium Deficiency",
+    "Iron Deficiency",
+    "Potassium"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "image": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project\\data\\tomato\\splits\\test\\Tomato___Early_blight\\25cc64d3-0ea1-4082-9b2a-bcaee3056580___RS_Erly.B 9602.JPG",
+  "crop": "tomato",
+  "vision": {
+    "disease": {
+      "class": "Tomato___Late_blight",
+      "confidence": 0.714686
+    },
+    "nutrient": {
+      "class": "Magnesium Deficiency",
+      "confidence": 0.998996
+    },
+    "pests": [
+      {
+        "class": "beet_armyworm",
+        "confidence": 0.49453,
+        "bbox": [
+          14.69,
+          12.13,
+          252.4,
+          242.76
+        ]
+      },
+      {
+        "class": "prodenia_litura",
+        "confidence": 0.484919,
+        "bbox": [
+          18.21,
+          11.76,
+          254.33,
+          250.51
+        ]
+      }
+    ],
+    "pest_summary": {
+      "total_detections": 2,
+      "counts_by_class": {
+        "beet_armyworm": 1,
+        "prodenia_litura": 1
+      }
+    }
+  },
+  "sensors": {
+    "soil_moisture_pct": 40.6,
+    "air_temperature_c": 20.5,
+    "relative_humidity_pct": 46.5,
+    "soil_temperature_c": 23.3,
+    "soil_ph": 7.34,
+    "soil_ec_ms_cm": 1.79
+  },
+  "risk": {
+    "environment": {
+      "water_stress": 0.0,
+      "heat_stress": 0.0,
+      "waterlogging": 0.0,
+      "overall_risk": 0.0,
+      "fungal_environment": "normal"
+    },
+    "disease_risk": 71.5,
+    "nutrient_risk": 99.9,
+    "pest_risk": 60.0,
+    "overall_risk": 57.0,
+    "overall_level": "MODERATE"
+  },
+  "recommendation": "Continue monitoring; no immediate environmental intervention is indicated.",
+  "notes": [
+    "Environmental risk uses prototype heuristic rules.",
+    "Vision outputs are model predictions, not guaranteed diagnoses.",
+    "Pest detections use the IP102-derived object detector."
+  ]
+}

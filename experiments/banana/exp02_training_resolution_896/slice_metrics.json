@@ -1,0 +1,164 @@
+{
+  "baseline": {
+    "checkpoint": "models\\multi_crop_pest\\banana\\best.pt",
+    "sha256": "acc068b32398d2af4c6ad73d1114f1c12389486c8ee2774153ff5d35de836c24",
+    "imgsz": 640,
+    "images": 11,
+    "instances": 227,
+    "latency_ms_per_image": 29.217490926384926,
+    "peak_vram_allocated_bytes": 325999104,
+    "peak_vram_reserved_bytes": 400556032,
+    "localization_mean_matched_iou": 0.7217036685222693,
+    "small_objects": {
+      "gt": 167,
+      "pred": 47,
+      "matched": 1,
+      "precision": 0.02127659574468085,
+      "recall": 0.005988023952095809
+    },
+    "crowded_images": [
+      {
+        "image": "A12_jpg.rf.daf812ae7b97a14324f3c68c23b7ea8f.jpg",
+        "gt": 59,
+        "pred": 34,
+        "matched": 22,
+        "mean_iou": 0.6883195348046413
+      },
+      {
+        "image": "A14_jpg.rf.5ce13df21cf4e924bb43137bf23b0de2.jpg",
+        "gt": 64,
+        "pred": 64,
+        "matched": 56,
+        "mean_iou": 0.767799618450316
+      },
+      {
+        "image": "L21_png.rf.977816d66a89ebe5999d0b2acfdd9995.jpg",
+        "gt": 15,
+        "pred": 15,
+        "matched": 13,
+        "mean_iou": 0.6847201398116479
+      },
+      {
+        "image": "L3_jpg.rf.1242d320c7bef25e69acc561e83a6cb1.jpg",
+        "gt": 16,
+        "pred": 2,
+        "matched": 0,
+        "mean_iou": 0
+      },
+      {
+        "image": "LC10_jpg.rf.dc1c790757399ab7850f36bb3d71cf0f.jpg",
+        "gt": 51,
+        "pred": 60,
+        "matched": 25,
+        "mean_iou": 0.6912723223306902
+      }
+    ],
+    "per_class": {
+      "Aphid": {
+        "gt": 137,
+        "pred": 111,
+        "matched": 89,
+        "precision": 0.8018018018018018,
+        "recall": 0.6496350364963503,
+        "mean_matched_iou": 0.7345713004022697
+      },
+      "Lacewing": {
+        "gt": 35,
+        "pred": 19,
+        "matched": 17,
+        "precision": 0.8947368421052632,
+        "recall": 0.4857142857142857,
+        "mean_matched_iou": 0.6745506527865754
+      },
+      "Leaf Caterpillar": {
+        "gt": 55,
+        "pred": 66,
+        "matched": 29,
+        "precision": 0.4393939393939394,
+        "recall": 0.5272727272727272,
+        "mean_matched_iou": 0.7098547730114679
+      }
+    }
+  },
+  "candidate": {
+    "checkpoint": "experiments\\banana\\exp01_resolution\\run\\yolo11n_896\\weights\\best.pt",
+    "sha256": "87a6899f5fb8a108fbce96533d0d9fca04f9d3935df47ee09c2721957eaccd12",
+    "imgsz": 896,
+    "images": 11,
+    "instances": 227,
+    "latency_ms_per_image": 25.9455727328631,
+    "peak_vram_allocated_bytes": 587183616,
+    "peak_vram_reserved_bytes": 754974720,
+    "localization_mean_matched_iou": 0.7277451008800853,
+    "small_objects": {
+      "gt": 167,
+      "pred": 20,
+      "matched": 1,
+      "precision": 0.05,
+      "recall": 0.005988023952095809
+    },
+    "crowded_images": [
+      {
+        "image": "A12_jpg.rf.daf812ae7b97a14324f3c68c23b7ea8f.jpg",
+        "gt": 59,
+        "pred": 10,
+        "matched": 2,
+        "mean_iou": 0.8014200710948085
+      },
+      {
+        "image": "A14_jpg.rf.5ce13df21cf4e924bb43137bf23b0de2.jpg",
+        "gt": 64,
+        "pred": 53,
+        "matched": 46,
+        "mean_iou": 0.7617037845239532
+      },
+      {
+        "image": "L21_png.rf.977816d66a89ebe5999d0b2acfdd9995.jpg",
+        "gt": 15,
+        "pred": 13,
+        "matched": 11,
+        "mean_iou": 0.6755513739071085
+      },
+      {
+        "image": "L3_jpg.rf.1242d320c7bef25e69acc561e83a6cb1.jpg",
+        "gt": 16,
+        "pred": 13,
+        "matched": 0,
+        "mean_iou": 0
+      },
+      {
+        "image": "LC10_jpg.rf.dc1c790757399ab7850f36bb3d71cf0f.jpg",
+        "gt": 51,
+        "pred": 11,
+        "matched": 4,
+        "mean_iou": 0.6165919691114264
+      }
+    ],
+    "per_class": {
+      "Aphid": {
+        "gt": 137,
+        "pred": 80,
+        "matched": 54,
+        "precision": 0.675,
+        "recall": 0.39416058394160586,
+        "mean_matched_iou": 0.7459570219355581
+      },
+      "Lacewing": {
+        "gt": 35,
+        "pred": 28,
+        "matched": 13,
+        "precision": 0.4642857142857143,
+        "recall": 0.37142857142857144,
+        "mean_matched_iou": 0.6825187649807003
+      },
+      "Leaf Caterpillar": {
+        "gt": 55,
+        "pred": 10,
+        "matched": 8,
+        "precision": 0.8,
+        "recall": 0.14545454545454545,
+        "mean_matched_iou": 0.6783074295921432
+      }
+    }
+  }
+}

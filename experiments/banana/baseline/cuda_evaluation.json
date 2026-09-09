@@ -1,0 +1,35 @@
+{
+  "experiment": "exp00_baseline_cuda",
+  "checkpoint_identifier": "models\\multi_crop_pest\\banana\\best.pt",
+  "checkpoint_sha256": "acc068b32398d2af4c6ad73d1114f1c12389486c8ee2774153ff5d35de836c24",
+  "dataset_version": "banana_pest_v1",
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "imgsz": 640,
+  "batch": 8,
+  "precision": 0.754782031796892,
+  "recall": 0.5156098035511373,
+  "map50": 0.4728765062693538,
+  "map50_95": 0.19872004155114378,
+  "per_class": {
+    "Aphid": {
+      "precision": 0.8307673379204169,
+      "recall": 0.6091670729910741,
+      "map50": 0.6033106430759504,
+      "map50_95": 0.2630588437284742
+    },
+    "Lacewing": {
+      "precision": 0.9375,
+      "recall": 0.42857142857142855,
+      "map50": 0.401875,
+      "map50_95": 0.16075713869463867
+    },
+    "Leaf Caterpillar": {
+      "precision": 0.49607875747025926,
+      "recall": 0.509090909090909,
+      "map50": 0.41344387573211105,
+      "map50_95": 0.17234414223031871
+    }
+  },
+  "elapsed_seconds": 8.21
+}

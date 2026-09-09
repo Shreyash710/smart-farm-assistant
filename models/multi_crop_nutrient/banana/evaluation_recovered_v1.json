@@ -1,0 +1,101 @@
+{
+  "accuracy": 0.6723016905071522,
+  "macro_f1": 0.6125566010635243,
+  "correct": 517,
+  "incorrect": 252,
+  "mean_correct_confidence": 0.9021311827162479,
+  "mean_incorrect_confidence": 0.7434103893382209,
+  "classification_report": "                      precision    recall  f1-score   support\n\n    Boron Deficiency     0.8519    0.8519    0.8519        27\n  Calcium Deficiency     0.5155    0.4505    0.4808       111\n             Healthy     0.8150    0.8771    0.8449       236\n     Iron Deficiency     0.4000    0.2609    0.3158        23\nMagnesium Deficiency     0.3088    0.5526    0.3962        38\nPotassium Deficiency     0.8269    0.7963    0.8113        54\n  Sulphur Deficiency     0.6486    0.6897    0.6685       174\n     Zinc Deficiency     0.6620    0.4434    0.5311       106\n\n            accuracy                         0.6723       769\n           macro avg     0.6286    0.6153    0.6126       769\n        weighted avg     0.6777    0.6723    0.6691       769\n",
+  "confusion_matrix": [
+    [
+      23,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      50,
+      19,
+      2,
+      16,
+      2,
+      8,
+      12
+    ],
+    [
+      1,
+      6,
+      207,
+      1,
+      1,
+      2,
+      12,
+      6
+    ],
+    [
+      0,
+      3,
+      0,
+      6,
+      6,
+      2,
+      6,
+      0
+    ],
+    [
+      1,
+      7,
+      0,
+      1,
+      21,
+      1,
+      6,
+      1
+    ],
+    [
+      0,
+      3,
+      2,
+      0,
+      2,
+      43,
+      4,
+      0
+    ],
+    [
+      0,
+      10,
+      18,
+      4,
+      15,
+      2,
+      120,
+      5
+    ],
+    [
+      0,
+      16,
+      8,
+      0,
+      6,
+      0,
+      29,
+      47
+    ]
+  ],
+  "classes": [
+    "Boron Deficiency",
+    "Calcium Deficiency",
+    "Healthy",
+    "Iron Deficiency",
+    "Magnesium Deficiency",
+    "Potassium Deficiency",
+    "Sulphur Deficiency",
+    "Zinc Deficiency"
+  ]
+}

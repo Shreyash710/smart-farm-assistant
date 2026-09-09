@@ -1,0 +1,36 @@
+{
+  "experiment": "exp01_resolution",
+  "candidate_checkpoint": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project.worktrees\\end-to-end-scan-contract-testing\\experiments\\banana\\exp01_resolution\\run\\yolo11n_896\\weights\\best.pt",
+  "candidate_sha256": "87a6899f5fb8a108fbce96533d0d9fca04f9d3935df47ee09c2721957eaccd12",
+  "baseline_checkpoint": "models/multi_crop_pest/banana/best.pt",
+  "dataset_version": "banana_pest_v1",
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "imgsz": 896,
+  "batch": 4,
+  "precision": 0.6686034889567273,
+  "recall": 0.30124814358391006,
+  "map50": 0.26428954525983195,
+  "map50_95": 0.11121882737146659,
+  "per_class": {
+    "Aphid": {
+      "precision": 0.7115418423084687,
+      "recall": 0.38686131386861317,
+      "map50": 0.35324879450965463,
+      "map50_95": 0.1676250535429712
+    },
+    "Lacewing": {
+      "precision": 0.49426862456171305,
+      "recall": 0.37142857142857144,
+      "map50": 0.30236984126984123,
+      "map50_95": 0.1289064285714286
+    },
+    "Leaf Caterpillar": {
+      "precision": 0.8,
+      "recall": 0.14545454545454545,
+      "map50": 0.13725,
+      "map50_95": 0.037125000000000005
+    }
+  },
+  "elapsed_seconds": 8.3
+}

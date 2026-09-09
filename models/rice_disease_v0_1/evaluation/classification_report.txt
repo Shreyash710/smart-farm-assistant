@@ -1,0 +1,13 @@
+                 precision    recall  f1-score   support
+
+        Healthy     0.8061    0.8681    0.8360        91
+         Insect     0.8810    0.8605    0.8706        43
+     Leaf Scald     0.7097    0.6875    0.6984        64
+     Rice Blast     0.8200    0.7810    0.8000       105
+Rice Leaffolder     0.8000    0.7368    0.7671        38
+   Rice Stripes     0.5778    0.6341    0.6047        41
+    Rice Tungro     0.6486    0.6486    0.6486        37
+
+       accuracy                         0.7637       419
+      macro avg     0.7490    0.7452    0.7465       419
+   weighted avg     0.7657    0.7637    0.7641       419

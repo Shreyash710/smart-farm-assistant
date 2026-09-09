@@ -1,0 +1,19 @@
+{
+  "baseline": {
+    "parameters": 2590425,
+    "checkpoint_size_bytes": 5476954,
+    "inference_latency_ms_per_image": 32.22519999623976,
+    "peak_vram_allocated_bytes": 325999104,
+    "peak_vram_reserved_bytes": 400556032,
+    "sha256": "acc068b32398d2af4c6ad73d1114f1c12389486c8ee2774153ff5d35de836c24"
+  },
+  "candidate": {
+    "parameters": 9428953,
+    "checkpoint_size_bytes": 19179802,
+    "inference_latency_ms_per_image": 22.186945446512915,
+    "peak_vram_allocated_bytes": 570648576,
+    "peak_vram_reserved_bytes": 834666496,
+    "sha256": "beeb8594a510e5e025bcfc4bc92c5bcd8cf3e668181139027f40a4c307c76adc"
+  },
+  "decision": "INVESTIGATE"
+}

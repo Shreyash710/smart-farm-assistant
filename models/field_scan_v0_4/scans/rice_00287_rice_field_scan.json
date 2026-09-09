@@ -1,0 +1,54 @@
+{
+  "image": "rice_00287.jpg",
+  "image_quality": {
+    "acceptable": true,
+    "brightness": 153.09,
+    "contrast": 39.2,
+    "sharpness_proxy": 104.66,
+    "problems": []
+  },
+  "vision": {
+    "disease": {
+      "class": "Healthy",
+      "confidence": 0.919305,
+      "status": "CONFIDENT"
+    },
+    "nutrient": {
+      "class": "Nitrogen Deficiency",
+      "confidence": 0.935722,
+      "status": "CONFIDENT"
+    },
+    "pests": [],
+    "pest_count": 0
+  },
+  "sensors": {
+    "soil_moisture_pct": 40.6,
+    "air_temperature_c": 20.5,
+    "relative_humidity_pct": 46.5,
+    "soil_temperature_c": 23.3,
+    "soil_ph": 7.34,
+    "soil_ec_ms_cm": 1.79
+  },
+  "environmental_risk": {
+    "water_stress": 0.0,
+    "heat_stress": 0.0,
+    "waterlogging": 0.0,
+    "overall_risk": 0.0,
+    "fungal_environment": "normal"
+  },
+  "evidence_summary": {
+    "disease_evidence": 91.9,
+    "nutrient_evidence": 93.6,
+    "pest_evidence": 0.0,
+    "environmental_risk": 0.0
+  },
+  "overall_risk": {
+    "score": 55.6,
+    "level": "MODERATE"
+  },
+  "warnings": [],
+  "recommendation": "Continue monitoring; no immediate environmental intervention is indicated.",
+  "prototype_disclaimer": "This is an engineering prototype. Vision confidence is not equivalent to disease severity or agronomic risk. Environmental risk uses prototype heuristic rules.",
+  "crop": "rice",
+  "sensor_source": "simulator"
+}

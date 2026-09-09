@@ -1,0 +1,24 @@
+{
+  "experiment": "exp00_baseline",
+  "status": "immutable",
+  "checkpoint_identifier": "models/multi_crop_pest/banana/best.pt",
+  "checkpoint_sha256": "acc068b32398d2af4c6ad73d1114f1c12389486c8ee2774153ff5d35de836c24",
+  "dataset_name": "banana_pest",
+  "dataset_version": "v1",
+  "split": "test",
+  "images": 11,
+  "instances": 227,
+  "evaluation": {
+    "imgsz": 640,
+    "confidence": 0.25,
+    "iou_nms": 0.45,
+    "device": "cpu"
+  },
+  "metrics": {
+    "precision": 0.7543699807,
+    "recall": 0.5167453742,
+    "map50": 0.4728384545,
+    "map50_95": 0.1987162364
+  },
+  "notes": "Frozen checkpoint re-evaluation; no production or checkpoint changes."
+}

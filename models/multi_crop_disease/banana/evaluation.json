@@ -1,0 +1,31 @@
+{
+  "accuracy": 0.8841698841698842,
+  "macro_f1": 0.8789997115574381,
+  "correct": 458,
+  "incorrect": 60,
+  "mean_correct_confidence": 0.9711923433963909,
+  "mean_incorrect_confidence": 0.8368711456656456,
+  "classification_report": "                  precision    recall  f1-score   support\n\n         Healthy     0.7778    0.9917    0.8718       120\n  Panama Disease     0.8614    0.8788    0.8700        99\nSigatoka Disease     0.9545    0.8428    0.8952       299\n\n        accuracy                         0.8842       518\n       macro avg     0.8646    0.9044    0.8790       518\n    weighted avg     0.8958    0.8842    0.8850       518\n",
+  "confusion_matrix": [
+    [
+      119,
+      0,
+      1
+    ],
+    [
+      1,
+      87,
+      11
+    ],
+    [
+      33,
+      14,
+      252
+    ]
+  ],
+  "classes": [
+    "Healthy",
+    "Panama Disease",
+    "Sigatoka Disease"
+  ]
+}

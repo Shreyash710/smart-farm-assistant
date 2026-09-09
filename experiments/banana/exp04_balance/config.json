@@ -1,0 +1,8 @@
+{
+  "experiment": "exp04_balance",
+  "status": "deferred",
+  "strategy": "not selected",
+  "reason": "Class balancing is intentionally evaluated only after resolution, capacity, and small-object strategy experiments.",
+  "dataset_version": "banana_pest_v1",
+  "checkpoint_identifier": null
+}

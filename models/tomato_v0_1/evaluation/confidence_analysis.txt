@@ -1,0 +1,5 @@
+Mean confidence on correct predictions: 0.998680
+Mean confidence on incorrect predictions: 0.648593
+Total test images: 2734
+Correct predictions: 2727
+Incorrect predictions: 7

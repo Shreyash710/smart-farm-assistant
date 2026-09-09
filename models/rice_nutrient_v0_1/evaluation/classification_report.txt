@@ -1,0 +1,9 @@
+                       precision    recall  f1-score   support
+
+  Nitrogen Deficiency     0.9420    0.9848    0.9630        66
+Phosphorus Deficiency     0.9592    0.9216    0.9400        51
+ Potassium Deficiency     0.9825    0.9655    0.9739        58
+
+             accuracy                         0.9600       175
+            macro avg     0.9612    0.9573    0.9590       175
+         weighted avg     0.9604    0.9600    0.9599       175

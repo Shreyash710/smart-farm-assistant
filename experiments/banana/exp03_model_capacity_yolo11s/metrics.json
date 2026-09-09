@@ -1,0 +1,47 @@
+{
+  "experiment": "exp03_model_capacity_yolo11s",
+  "decision": "INVESTIGATE",
+  "checkpoint_identifier": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project.worktrees\\end-to-end-scan-contract-testing\\experiments\\banana\\exp03_model_capacity_yolo11s\\run\\yolo11s_640\\weights\\best.pt",
+  "checkpoint_sha256": "beeb8594a510e5e025bcfc4bc92c5bcd8cf3e668181139027f40a4c307c76adc",
+  "dataset_version": "banana_pest_v1",
+  "test_images": 11,
+  "test_instances": 227,
+  "imgsz": 640,
+  "batch": 8,
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "pytorch": "2.14.0+cu130",
+  "cuda_runtime": "13.0",
+  "ultralytics": "8.4.143",
+  "precision": 0.699299483360828,
+  "recall": 0.5687616519733307,
+  "map50": 0.4783982606083897,
+  "map50_95": 0.20106698948372193,
+  "per_class": {
+    "Aphid": {
+      "precision": 0.8256880733944955,
+      "recall": 0.656934306569343,
+      "map50": 0.640309483839796,
+      "map50_95": 0.29747458663314436
+    },
+    "Lacewing": {
+      "precision": 0.8095238095238095,
+      "recall": 0.4857142857142857,
+      "map50": 0.4562301587301587,
+      "map50_95": 0.15503555088702148
+    },
+    "Leaf Caterpillar": {
+      "precision": 0.4626865671641791,
+      "recall": 0.5636363636363636,
+      "map50": 0.3386551392552143,
+      "map50_95": 0.15069083093099983
+    }
+  },
+  "parameters": 9428953,
+  "checkpoint_size_bytes": 19179802,
+  "inference_latency_ms_per_image": 24.829081809994847,
+  "peak_vram_allocated_bytes": 596846080,
+  "peak_vram_reserved_bytes": 918552576,
+  "evaluation_seconds": 8.710257300175726
+}

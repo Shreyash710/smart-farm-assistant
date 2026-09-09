@@ -1,0 +1,19 @@
+{
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "classification_report": "                         precision    recall  f1-score   support\n\nCherry___Powdery_mildew     1.0000    1.0000    1.0000       159\n       Cherry___healthy     1.0000    1.0000    1.0000       129\n\n               accuracy                         1.0000       288\n              macro avg     1.0000    1.0000    1.0000       288\n           weighted avg     1.0000    1.0000    1.0000       288\n",
+  "confusion_matrix": [
+    [
+      159,
+      0
+    ],
+    [
+      0,
+      129
+    ]
+  ],
+  "correct": 288,
+  "incorrect": 0,
+  "mean_correct_confidence": 0.9940543512089385,
+  "mean_incorrect_confidence": null
+}

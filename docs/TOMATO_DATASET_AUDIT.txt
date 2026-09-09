@@ -1,0 +1,29 @@
+SIH26180 TOMATO DATASET AUDIT
+==================================================
+
+Total images: 18,160
+
+CLASS DISTRIBUTION
+--------------------------------------------------
+Tomato___Bacterial_spot: 2,127 (11.71%)
+Tomato___Early_blight: 1,000 (5.51%)
+Tomato___Late_blight: 1,909 (10.51%)
+Tomato___Leaf_Mold: 952 (5.24%)
+Tomato___Septoria_leaf_spot: 1,771 (9.75%)
+Tomato___Spider_mites Two-spotted_spider_mite: 1,676 (9.23%)
+Tomato___Target_Spot: 1,404 (7.73%)
+Tomato___Tomato_Yellow_Leaf_Curl_Virus: 5,357 (29.50%)
+Tomato___Tomato_mosaic_virus: 373 (2.05%)
+Tomato___healthy: 1,591 (8.76%)
+
+IMAGE DIMENSIONS
+--------------------------------------------------
+Most common widths:
+256: 18,160
+
+Most common heights:
+256: 18,160
+
+CORRUPT / UNREADABLE FILES
+--------------------------------------------------
+Count: 0

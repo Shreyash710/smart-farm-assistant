@@ -1,0 +1,16 @@
+{
+  "experiment": "exp01_resolution",
+  "question": "Does larger inference resolution improve small-object recall?",
+  "checkpoint_identifier": "models/multi_crop_pest/banana/best.pt",
+  "dataset_name": "banana_pest",
+  "dataset_version": "v1",
+  "training": false,
+  "inference_only": true,
+  "baseline_imgsz": 640,
+  "candidate_imgsz": 896,
+  "confidence": 0.25,
+  "iou_nms": 0.45,
+  "device": "cpu",
+  "cuda_available": false,
+  "gpu_constraint": "PyTorch is CPU-only in this environment; no training was run."
+}

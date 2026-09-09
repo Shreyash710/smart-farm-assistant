@@ -1,0 +1,10 @@
+                      precision    recall  f1-score   support
+
+             Healthy     1.0000    1.0000    1.0000        22
+ Nitrogen Deficiency     1.0000    1.0000    1.0000        37
+Magnesium Deficiency     1.0000    1.0000    1.0000        95
+Potassium Deficiency     1.0000    1.0000    1.0000         8
+
+            accuracy                         1.0000       162
+           macro avg     1.0000    1.0000    1.0000       162
+        weighted avg     1.0000    1.0000    1.0000       162

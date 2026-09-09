@@ -1,0 +1,8 @@
+image_path,actual_class,predicted_class,confidence
+C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\tomato\splits\test\Tomato___Early_blight\25cc64d3-0ea1-4082-9b2a-bcaee3056580___RS_Erly.B 9602.JPG,Tomato___Early_blight,Tomato___Late_blight,0.7128
+C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\tomato\splits\test\Tomato___Early_blight\bde8917a-9b0c-4a7b-8ff1-26f31609d6d7___RS_Erly.B 7750.JPG,Tomato___Early_blight,Tomato___Tomato_mosaic_virus,0.76627
+C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\tomato\splits\test\Tomato___Late_blight\189f8e47-0892-4c82-b0b9-7a51b6c83a04___RS_Late.B 7193.JPG,Tomato___Late_blight,Tomato___Early_blight,0.571534
+C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\tomato\splits\test\Tomato___Late_blight\dd52a1b4-1d20-4417-96c9-48baac62f15b___RS_Late.B 5202.JPG,Tomato___Late_blight,Tomato___Early_blight,0.574209
+C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\tomato\splits\test\Tomato___Target_Spot\21aa9ddb-0051-41c7-b1e3-316c20c64483___Com.G_TgS_FL 8151.JPG,Tomato___Target_Spot,Tomato___Septoria_leaf_spot,0.341895
+C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\tomato\splits\test\Tomato___Target_Spot\8fbf987c-a9b3-45d9-a2ec-6304f9762530___Com.G_TgS_FL 9862.JPG,Tomato___Target_Spot,Tomato___Spider_mites Two-spotted_spider_mite,0.652216
+C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\tomato\splits\test\Tomato___Tomato_Yellow_Leaf_Curl_Virus\67827bc5-e033-4e96-ae21-12c06dffa03f___YLCV_GCREC 5300.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Spider_mites Two-spotted_spider_mite,0.921227

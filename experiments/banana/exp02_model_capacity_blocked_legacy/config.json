@@ -1,0 +1,10 @@
+{
+  "experiment": "exp02_model_capacity",
+  "status": "blocked",
+  "question": "Is YOLO11n capacity-limited?",
+  "baseline_model": "YOLO11n",
+  "candidate_model": "not run",
+  "reason": "PyTorch 2.13.0+cpu reports cuda_available=false; no safe 4GB-GPU training environment is active.",
+  "checkpoint_identifier": null,
+  "dataset_version": "banana_pest_v1"
+}
