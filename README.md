@@ -1,48 +1,554 @@
-# SIH26180 — Edge-AI Smart Farming Assistant
+# 🌱 Smart Farm Assistant — SIH26180
 
-Initial project scaffold for SIH 2026 Problem Statement SIH26180.
+> An AI-powered agricultural decision-support system for crop health monitoring, pest detection, field risk assessment, sensor insights, and grounded farm recommendations.
 
-## MVP scope
-- Crop 1: Tomato
-- Crop 2: Cotton (Phase 2)
-- Vision: disease/health classification first; pest detection later
-- Sensors: soil moisture, temperature/humidity, soil temperature, optional pH/EC
-- Intelligence: local-first risk scoring and recommendations
-- Connectivity: offline-first; cloud sync is optional and secondary
+**Smart India Hackathon — SIH26180**
 
-## Development sequence
-1. Tomato vision baseline
-2. Sensor acquisition + simulator
-3. Irrigation/water-stress model
-4. Vision + sensor fusion
-5. Disaster-risk rules/models
-6. Nutrient-deficiency module
-7. Pest detector
-8. Edge deployment and benchmarking
-9. Dashboard/mobile client
-10. Field validation
+---
 
-## Folder layout
-- `src/vision/` — image preprocessing/training/inference
-- `src/sensors/` — sensor interfaces and simulator
-- `src/fusion/` — multimodal risk engine
-- `src/api/` — service layer
-- `configs/` — project configuration
-- `tests/` — automated tests
-- `docs/` — design notes
-- `data/` — datasets (do not commit restricted/raw data)
-- `models/` — exported models (do not commit large binaries)
+## 📌 Overview
 
-## First technical target
-A laptop-runnable local prototype that accepts either a crop image or simulated sensor values and returns:
-- health/disease prediction placeholder
-- water-stress risk
-- heat-stress risk
-- overall farm risk score
-- explanation + recommended next action
+Smart Farm Assistant is an AI-assisted agricultural platform designed to help farmers and agricultural users make faster, evidence-based decisions about crop health.
 
-## Sources to verify during implementation
-- SIH26180 official problem wording
-- Qualcomm AI Hub / AI Hub Models for on-device optimization
-- PlantVillage / field tomato datasets
-- IP102 for pest-recognition research
+The system combines:
+
+- 📷 AI-based crop and pest detection
+- 🌾 Field-level monitoring
+- 📊 Historical scan analysis
+- ⚠️ Deterministic crop-risk assessment
+- 🌡️ Environmental and soil sensor data
+- 🤖 Grounded AgroGPT recommendations
+- 🧠 Farm memory and historical context
+- 🌐 A modern React-based web interface
+
+The platform follows a simple principle:
+
+> **Detect → Understand → Assess Risk → Recommend → Monitor**
+
+Recommendations are grounded in detected observations, field history, sensor information, and deterministic risk rules.
+
+---
+
+# ✨ Key Features
+
+## 📷 AI Pest Detection
+
+Upload a crop image and analyze it using trained YOLO-based object detection models.
+
+The current production banana pipeline supports:
+
+- Aphid
+- Lacewing
+- Leaf Caterpillar
+
+The system returns detected classes, confidence scores, bounding boxes, detection counts, model provenance, and image-quality information.
+
+## 🌾 Multi-Crop Intelligence
+
+The project includes a shared IP102-based pest detection pipeline alongside crop-specific models.
+
+The model-registry architecture allows additional crop-specific models to be integrated without redesigning the complete application.
+
+## 📊 Field Workspace
+
+Fields maintain their own history and context.
+
+```http
+GET /fields
+GET /fields/{field_id}
+GET /fields/{field_id}/history
+GET /fields/{field_id}/risk
+```
+
+This allows the application to track changes over time rather than treating every image as an isolated prediction.
+
+## ⚠️ Deterministic Risk Assessment
+
+The rule-based field risk engine uses:
+
+| Score | Risk |
+|---:|---|
+| 0–24 | 🟢 LOW |
+| 25–49 | 🟡 MODERATE |
+| 50–74 | 🟠 HIGH |
+| 75–100 | 🔴 CRITICAL |
+
+The system supports `INSUFFICIENT_DATA` when there is not enough reliable information for a meaningful biological risk assessment.
+
+**Risk Rule Version:** `1.0.0`
+
+## 🤖 AgroGPT
+
+AgroGPT provides natural-language explanations and recommendations using available farm evidence.
+
+```http
+POST /agrogpt/query
+```
+
+Structured responses include:
+
+```text
+answer
+confidence
+evidence
+warnings
+limitations
+recommendations
+context_timestamp
+field_id
+scan_ids
+risk_rule_version
+```
+
+The grounded design avoids inventing pesticide names, dosages, unsupported treatments, diagnoses, sensor readings, or field history.
+
+## 🌡️ Sensor Integration
+
+Supported measurements:
+
+| Sensor | Unit |
+|---|---|
+| Soil Moisture | % |
+| Air Temperature | °C |
+| Relative Humidity | % |
+| Soil Temperature | °C |
+| Soil pH | pH |
+| Electrical Conductivity | mS/cm |
+
+```http
+GET /fields/{field_id}/sensors
+GET /fields/{field_id}/sensors/latest
+```
+
+Sensor freshness uses a 120-second threshold:
+
+| Status | Meaning |
+|---|---|
+| `FRESH` | Reading ≤ 120 seconds old |
+| `STALE` | Reading > 120 seconds old |
+| `INVALID` | Missing, non-numeric, non-finite, or out-of-range |
+| `UNKNOWN` | Valid reading without timestamp |
+
+Sensor data currently contributes warnings and context but does not directly increase biological pest-risk scores.
+
+---
+
+# 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A[Farmer / User] --> B[React Web Application]
+    B --> C[Vite Development Server]
+    C --> D[FastAPI Backend]
+
+    D --> E[AI Inference Pipeline]
+    E --> F[Banana Pest Detector]
+    E --> G[Shared IP102 Model]
+
+    D --> H[Farm Memory]
+    D --> I[Risk Engine]
+    D --> J[Sensor Service]
+    D --> K[AgroGPT]
+
+    H --> I
+    J --> K
+    E --> K
+    I --> K
+
+    K --> D
+    D --> B
+```
+
+---
+
+# 🧩 Technology Stack
+
+### Frontend
+- React
+- TypeScript
+- Vite
+- Component-based UI
+- Responsive dashboard interface
+
+### Backend
+- Python
+- FastAPI
+- Pydantic
+- REST APIs
+
+### AI / Computer Vision
+- YOLO
+- Ultralytics
+- IP102 pest dataset/model
+- Crop-specific pest detection models
+
+### Intelligence
+- Farm Memory
+- Field history
+- Deterministic risk engine
+- Sensor interpretation
+- Grounded AgroGPT
+
+### Development
+- Git
+- GitHub
+- PowerShell
+- Python virtual environments
+- Automated backend tests
+
+---
+
+# 📁 Project Structure
+
+```text
+sih26180_project/
+│
+├── configs/
+├── docs/
+├── experiments/
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── models/
+│   ├── multi_crop_pest/
+│   │   └── banana/
+│   │       └── best.pt
+│   │
+│   └── pest_detector_v0_2/
+│       └── yolo11n_ip102_v2/
+│           └── weights/
+│               └── best.pt
+│
+├── model_registry/
+├── requirements/
+├── scripts/
+├── src/
+├── tests/
+├── .gitignore
+├── README.md
+└── requirements.txt
+```
+
+---
+
+# 🚀 Getting Started
+
+## 1. Clone the Repository
+
+```bash
+git clone https://github.com/Shreyash710/smart-farm-assistant.git
+cd smart-farm-assistant
+```
+
+## 2. Backend Setup
+
+Create a Python virtual environment:
+
+```powershell
+python -m venv .venv
+```
+
+Activate it:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```powershell
+pip install -r requirements.txt
+```
+
+## 3. Run the Backend
+
+Start the FastAPI application using the project's backend entry point.
+
+Backend:
+
+```text
+http://127.0.0.1:8000
+```
+
+API documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+## 4. Frontend Setup
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend:
+
+```text
+http://localhost:5173
+```
+
+The Vite configuration proxies `/api/*` requests to the FastAPI backend.
+
+---
+
+# 🔌 API Overview
+
+### Field APIs
+
+```http
+GET /fields
+GET /fields/{field_id}
+GET /fields/{field_id}/history
+GET /fields/{field_id}/risk
+```
+
+### Sensor APIs
+
+```http
+GET /fields/{field_id}/sensors
+GET /fields/{field_id}/sensors/latest
+```
+
+### AI / Advisory
+
+```http
+POST /agrogpt/query
+POST /advisory
+```
+
+The legacy `/advisory` endpoint is preserved for backward compatibility.
+
+---
+
+# 🧠 AI Model Information
+
+## Banana Pest Detector
+
+Production configuration:
+
+```text
+Model: YOLO11n
+Input Size: 640
+```
+
+Classes:
+
+```text
+0 → Aphid
+1 → Lacewing
+2 → Leaf Caterpillar
+```
+
+Model:
+
+```text
+models/multi_crop_pest/banana/best.pt
+```
+
+## Shared IP102 Model
+
+```text
+models/pest_detector_v0_2/yolo11n_ip102_v2/weights/best.pt
+```
+
+The shared model contains 23 pest classes.
+
+Example supported detection:
+
+```text
+Sternochetus frigidus
+```
+
+---
+
+# 📈 Model Evaluation
+
+The production banana detector was evaluated on a held-out test set.
+
+| Metric | Score |
+|---|---:|
+| Precision | 0.7533 |
+| Recall | 0.5140 |
+| mAP@50 | 0.4729 |
+| mAP@50–95 | 0.1987 |
+
+Evaluation set:
+
+```text
+11 test images
+227 annotated instances
+```
+
+These metrics represent experimental model performance and are not a guarantee of field-level accuracy.
+
+---
+
+# 🧪 Experiments
+
+## YOLO11n — Baseline
+
+The baseline production configuration was retained because of its balance between inference speed, model size, precision, and deployment simplicity.
+
+## YOLO11s — 640
+
+```text
+Precision: 0.6993
+Recall:    0.5688
+mAP@50:    0.4784
+mAP@50-95: 0.2011
+```
+
+Status:
+
+```text
+INVESTIGATE
+```
+
+It was not promoted to production.
+
+## Adaptive Tiling
+
+Tiled inference was investigated to improve detection of small objects. It did not provide sufficient improvement to justify additional latency and complexity, so it was rejected for the production pipeline.
+
+---
+
+# 🧪 Testing
+
+Run backend tests with:
+
+```powershell
+pytest
+```
+
+Additional development checks include:
+
+- Python compilation
+- Frontend TypeScript checking
+- Frontend production build
+- API smoke tests
+- Model validation
+
+---
+
+# 🔐 Model & Data Handling
+
+Large datasets and development artifacts are intentionally excluded from the public repository.
+
+The `.gitignore` excludes datasets, local model binaries, Python environments, cache files, and development artifacts.
+
+Production model weights required by the application are included in the repository.
+
+---
+
+# 🎯 Design Principles
+
+### 1. Evidence First
+Recommendations should be based on information actually available to the system.
+
+### 2. Explainability
+Users should be able to understand why a risk level or recommendation was produced.
+
+### 3. Deterministic Risk
+Risk scoring is handled by explicit rules rather than unrestricted language-model reasoning.
+
+### 4. Model Provenance
+Scan results retain information about the model used to produce them.
+
+### 5. Graceful Uncertainty
+When evidence is insufficient or image quality is unacceptable, the system can return:
+
+```text
+INSUFFICIENT_DATA
+```
+
+rather than presenting an unjustified risk assessment.
+
+---
+
+# ⚠️ Limitations
+
+Smart Farm Assistant is a decision-support prototype and should not be treated as a replacement for qualified agricultural expertise.
+
+Current limitations include:
+
+- Pest detection performance depends on image quality.
+- Small or heavily occluded pests can be difficult to detect.
+- The current crop-specific production model focuses on banana pests.
+- Sensor data quality depends on connected hardware.
+- Risk scoring is rule-based and should be validated against real agricultural outcomes.
+- AgroGPT recommendations are constrained by available evidence and should not be interpreted as guaranteed treatment instructions.
+- Model performance on controlled test data may differ from real-world field conditions.
+
+---
+
+# 🗺️ Roadmap
+
+- [ ] More crop-specific detection models
+- [ ] Improved small-object detection
+- [ ] Real-time IoT sensor integration
+- [ ] Historical disease/pest trend analysis
+- [ ] Weather-aware risk assessment
+- [ ] Offline/mobile support
+- [ ] Regional language expansion
+- [ ] Farmer feedback loops
+- [ ] Larger real-world field validation
+- [ ] Model performance monitoring
+- [ ] Agricultural expert validation
+
+---
+
+# 🏆 SIH26180
+
+This project was developed as part of the **Smart India Hackathon** under problem statement:
+
+```text
+SIH26180
+```
+
+The project focuses on combining computer vision, field intelligence, sensor data, and grounded AI assistance into a unified agricultural decision-support platform.
+
+---
+
+# 👨‍💻 Development
+
+Built using:
+
+```text
+Python
+FastAPI
+React
+TypeScript
+Vite
+YOLO
+Ultralytics
+IP102
+```
+
+---
+
+# 📄 License
+
+Add the project's intended license here before publishing if required.
+
+For example:
+
+```text
+MIT License
+```
+
+---
+
+# ⭐ Acknowledgements
+
+- Ultralytics YOLO
+- IP102 pest dataset
+- Open-source Python ecosystem
+- React ecosystem
+- FastAPI ecosystem
+- Smart India Hackathon
