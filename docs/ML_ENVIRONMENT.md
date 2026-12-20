@@ -57,8 +57,10 @@ Verification:
 ```
 
 Both commands completed successfully. The baseline checkpoint was loaded and
-GPU inference was verified before training. Its SHA256 remains
+GPU inference was verified before training. The original checkpoint SHA256 was
 `ACC068B32398D2AF4C6AD73D1114F1C12389486C8EE2774153FF5D35DE836C24`.
+The public copy has relative training paths. Run `python scripts/pest_demo.py`
+to verify the current hashes of both detectors.
 
 ## Compatibility notes
 

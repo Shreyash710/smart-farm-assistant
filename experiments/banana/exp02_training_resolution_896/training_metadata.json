@@ -1,8 +1,8 @@
 {
   "experiment": "exp01_resolution",
   "status": "trained",
-  "run_directory": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project.worktrees\\end-to-end-scan-contract-testing\\experiments\\banana\\exp01_resolution\\run\\yolo11n_896",
-  "checkpoint_identifier": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project.worktrees\\end-to-end-scan-contract-testing\\experiments\\banana\\exp01_resolution\\run\\yolo11n_896\\weights\\best.pt",
+  "run_directory": "experiments\\banana\\exp01_resolution\\run\\yolo11n_896",
+  "checkpoint_identifier": "experiments\\banana\\exp01_resolution\\run\\yolo11n_896\\weights\\best.pt",
   "checkpoint_sha256": "87a6899f5fb8a108fbce96533d0d9fca04f9d3935df47ee09c2721957eaccd12",
   "dataset_version": "banana_pest_v1",
   "device": "cuda:0",

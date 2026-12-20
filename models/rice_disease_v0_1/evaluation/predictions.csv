@@ -1,420 +1,420 @@
 image_path,actual_class,predicted_class,confidence,correct
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00287.jpg,Healthy,Healthy,0.919466,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00306.jpg,Healthy,Healthy,0.994232,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00308.jpg,Healthy,Healthy,0.991919,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00311.jpg,Healthy,Healthy,0.983846,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00313.jpg,Healthy,Healthy,0.995485,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00325.jpg,Healthy,Healthy,0.986242,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00327.jpg,Healthy,Healthy,0.945101,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00338.jpg,Healthy,Healthy,0.980579,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00348.jpg,Healthy,Healthy,0.974239,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00352.jpg,Healthy,Healthy,0.977948,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00354.jpg,Healthy,Healthy,0.997266,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00361.jpg,Healthy,Healthy,0.991018,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00362.jpg,Healthy,Healthy,0.854788,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00370.jpg,Healthy,Healthy,0.966329,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00375.jpg,Healthy,Healthy,0.997473,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00376.jpg,Healthy,Healthy,0.924296,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00380.jpg,Healthy,Healthy,0.951476,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00384.jpg,Healthy,Healthy,0.645334,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00385.jpg,Healthy,Healthy,0.820394,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00395.jpg,Healthy,Rice Stripes,0.70878,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00408.jpg,Healthy,Healthy,0.851632,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00423.jpg,Healthy,Healthy,0.951165,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00427.jpg,Healthy,Healthy,0.99443,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00440.jpg,Healthy,Healthy,0.990874,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00444.jpg,Healthy,Healthy,0.99406,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00447.jpg,Healthy,Healthy,0.418896,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00448.jpg,Healthy,Healthy,0.8153,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00456.jpg,Healthy,Healthy,0.98193,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00477.jpg,Healthy,Healthy,0.932576,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00484.jpg,Healthy,Healthy,0.999334,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00495.jpg,Healthy,Rice Blast,0.977641,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00497.jpg,Healthy,Healthy,0.767528,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00498.jpg,Healthy,Healthy,0.99268,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00501.jpg,Healthy,Healthy,0.993174,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00504.jpg,Healthy,Healthy,0.486626,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00505.jpg,Healthy,Rice Tungro,0.868054,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00506.jpg,Healthy,Healthy,0.488864,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00509.jpg,Healthy,Healthy,0.995688,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00514.jpg,Healthy,Healthy,0.625648,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00515.jpg,Healthy,Healthy,0.980318,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00519.jpg,Healthy,Healthy,0.770731,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00531.jpg,Healthy,Healthy,0.969314,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00533.jpg,Healthy,Healthy,0.997539,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00550.jpg,Healthy,Healthy,0.964756,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00551.jpg,Healthy,Rice Stripes,0.782105,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00552.jpg,Healthy,Healthy,0.991372,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00554.jpg,Healthy,Healthy,0.995963,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00555.jpg,Healthy,Healthy,0.981329,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00557.jpg,Healthy,Healthy,0.690787,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00562.jpg,Healthy,Healthy,0.992345,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00565.jpg,Healthy,Healthy,0.95614,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00577.jpg,Healthy,Healthy,0.999905,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00581.jpg,Healthy,Healthy,0.998729,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00603.jpg,Healthy,Healthy,0.995444,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00604.jpg,Healthy,Healthy,0.994452,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00613.jpg,Healthy,Healthy,0.99401,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00625.jpg,Healthy,Healthy,0.988565,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00629.jpg,Healthy,Healthy,0.997732,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00633.jpg,Healthy,Healthy,0.992494,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00644.jpg,Healthy,Rice Blast,0.917937,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00648.jpg,Healthy,Rice Blast,0.879561,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00651.jpg,Healthy,Rice Tungro,0.977621,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00654.jpg,Healthy,Healthy,0.999209,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00660.jpg,Healthy,Leaf Scald,0.578986,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00668.jpg,Healthy,Healthy,0.981133,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00669.jpg,Healthy,Healthy,0.994393,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00670.jpg,Healthy,Healthy,0.971576,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00686.jpg,Healthy,Rice Blast,0.654273,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00691.jpg,Healthy,Healthy,0.609432,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00710.jpg,Healthy,Healthy,0.974354,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00713.jpg,Healthy,Healthy,0.957269,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00740.jpg,Healthy,Healthy,0.992129,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00745.jpg,Healthy,Healthy,0.975977,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00750.jpg,Healthy,Healthy,0.945251,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00751.jpg,Healthy,Healthy,0.756842,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00754.jpg,Healthy,Healthy,0.910611,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00792.jpg,Healthy,Healthy,0.993104,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00798.jpg,Healthy,Healthy,0.998951,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00830.jpg,Healthy,Healthy,0.757333,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00839.jpg,Healthy,Healthy,0.984255,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00849.jpg,Healthy,Rice Blast,0.540938,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00855.jpg,Healthy,Rice Blast,0.94274,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00860.jpg,Healthy,Healthy,0.975728,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00866.jpg,Healthy,Healthy,0.845958,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00869.jpg,Healthy,Healthy,0.999671,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00873.jpg,Healthy,Rice Blast,0.756189,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00874.jpg,Healthy,Healthy,0.965648,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00876.jpg,Healthy,Healthy,0.971268,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00877.jpg,Healthy,Healthy,0.97523,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00878.jpg,Healthy,Healthy,0.927705,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Healthy\rice_00880.jpg,Healthy,Healthy,0.965652,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00003.jpg,Insect,Insect,0.996612,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00011.jpg,Insect,Insect,0.836338,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00012.jpg,Insect,Insect,0.55801,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00013.jpg,Insect,Insect,0.998329,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00015.jpg,Insect,Insect,0.63814,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00016.jpg,Insect,Insect,0.999553,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00023.jpg,Insect,Insect,0.999548,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00024.jpg,Insect,Healthy,0.678618,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00026.jpg,Insect,Insect,0.999979,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00039.jpg,Insect,Insect,0.999999,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00044.jpg,Insect,Insect,0.858657,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00047.jpg,Insect,Insect,0.999869,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00052.jpg,Insect,Insect,0.981099,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00055.jpg,Insect,Insect,0.99168,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00057.jpg,Insect,Insect,0.999343,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00067.jpg,Insect,Insect,0.990257,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00071.jpg,Insect,Insect,0.998353,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00081.jpg,Insect,Insect,0.62885,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00086.jpg,Insect,Insect,0.432113,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00088.jpg,Insect,Insect,0.981912,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00091.jpg,Insect,Insect,0.996238,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00097.jpg,Insect,Insect,0.999705,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00101.jpg,Insect,Rice Tungro,0.524624,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00111.jpg,Insect,Insect,0.984434,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00112.jpg,Insect,Insect,0.978188,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00114.jpg,Insect,Insect,0.999949,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00119.jpg,Insect,Rice Blast,0.626115,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00125.jpg,Insect,Insect,0.999992,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00140.jpg,Insect,Insect,0.999189,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00142.jpg,Insect,Insect,0.842933,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00154.jpg,Insect,Healthy,0.605019,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00174.jpg,Insect,Insect,0.995261,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00186.jpg,Insect,Rice Leaffolder,0.644795,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00195.jpg,Insect,Insect,0.989884,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00206.jpg,Insect,Insect,0.999947,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00214.jpg,Insect,Insect,0.995953,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00216.jpg,Insect,Insect,0.72673,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00229.jpg,Insect,Rice Tungro,0.890096,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00245.jpg,Insect,Insect,0.573318,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00257.jpg,Insect,Insect,0.984718,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00258.jpg,Insect,Insect,0.891267,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00260.jpg,Insect,Insect,0.473575,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Insect\rice_00272.jpg,Insect,Insect,0.798869,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02351.jpg,Leaf Scald,Leaf Scald,0.502575,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02360.jpg,Leaf Scald,Rice Stripes,0.306139,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02361.jpg,Leaf Scald,Rice Stripes,0.573387,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02363.jpg,Leaf Scald,Leaf Scald,0.963362,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02364.jpg,Leaf Scald,Leaf Scald,0.999933,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02370.jpg,Leaf Scald,Insect,0.66633,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02388.jpg,Leaf Scald,Leaf Scald,0.913235,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02392.jpg,Leaf Scald,Leaf Scald,0.920059,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02395.jpg,Leaf Scald,Leaf Scald,0.993319,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02397.jpg,Leaf Scald,Rice Stripes,0.414434,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02400.jpg,Leaf Scald,Leaf Scald,0.987238,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02405.jpg,Leaf Scald,Leaf Scald,0.790568,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02411.jpg,Leaf Scald,Leaf Scald,0.995682,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02419.jpg,Leaf Scald,Rice Blast,0.856749,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02427.jpg,Leaf Scald,Leaf Scald,0.864087,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02429.jpg,Leaf Scald,Leaf Scald,0.958404,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02449.jpg,Leaf Scald,Leaf Scald,0.896877,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02458.jpg,Leaf Scald,Leaf Scald,0.994177,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02459.jpg,Leaf Scald,Insect,0.543325,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02460.jpg,Leaf Scald,Rice Tungro,0.61124,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02462.jpg,Leaf Scald,Leaf Scald,0.731419,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02467.jpg,Leaf Scald,Leaf Scald,0.838688,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02473.jpg,Leaf Scald,Rice Stripes,0.494964,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02483.jpg,Leaf Scald,Leaf Scald,0.981043,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02488.jpg,Leaf Scald,Leaf Scald,0.721734,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02490.jpg,Leaf Scald,Leaf Scald,0.598138,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02498.jpg,Leaf Scald,Leaf Scald,0.984603,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02520.jpg,Leaf Scald,Leaf Scald,0.578272,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02522.jpg,Leaf Scald,Rice Stripes,0.39126,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02524.jpg,Leaf Scald,Rice Stripes,0.537601,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02531.jpg,Leaf Scald,Rice Stripes,0.531342,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02533.jpg,Leaf Scald,Leaf Scald,0.945071,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02541.jpg,Leaf Scald,Rice Tungro,0.368345,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02542.jpg,Leaf Scald,Leaf Scald,0.906153,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02562.jpg,Leaf Scald,Rice Leaffolder,0.900388,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02564.jpg,Leaf Scald,Leaf Scald,0.96842,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02577.jpg,Leaf Scald,Leaf Scald,0.982013,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02583.jpg,Leaf Scald,Leaf Scald,0.985259,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02606.jpg,Leaf Scald,Leaf Scald,0.936936,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02622.jpg,Leaf Scald,Leaf Scald,0.923319,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02627.jpg,Leaf Scald,Leaf Scald,0.530306,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02630.jpg,Leaf Scald,Leaf Scald,0.938189,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02635.jpg,Leaf Scald,Leaf Scald,0.975007,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02643.jpg,Leaf Scald,Rice Tungro,0.85781,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02649.jpg,Leaf Scald,Leaf Scald,0.94425,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02650.jpg,Leaf Scald,Leaf Scald,0.832502,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02656.jpg,Leaf Scald,Rice Stripes,0.456372,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02657.jpg,Leaf Scald,Rice Leaffolder,0.909089,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02664.jpg,Leaf Scald,Leaf Scald,0.970047,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02669.jpg,Leaf Scald,Leaf Scald,0.820373,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02675.jpg,Leaf Scald,Leaf Scald,0.984072,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02680.jpg,Leaf Scald,Insect,0.656533,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02694.jpg,Leaf Scald,Rice Leaffolder,0.638081,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02705.jpg,Leaf Scald,Leaf Scald,0.924963,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02707.jpg,Leaf Scald,Leaf Scald,0.695612,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02714.jpg,Leaf Scald,Leaf Scald,0.61158,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02725.jpg,Leaf Scald,Leaf Scald,0.480521,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02727.jpg,Leaf Scald,Leaf Scald,0.993617,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02734.jpg,Leaf Scald,Rice Tungro,0.697741,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02750.jpg,Leaf Scald,Rice Leaffolder,0.999457,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02753.jpg,Leaf Scald,Leaf Scald,0.864211,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02756.jpg,Leaf Scald,Leaf Scald,0.7174,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02759.jpg,Leaf Scald,Leaf Scald,0.998446,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Leaf Scald\rice_02765.jpg,Leaf Scald,Leaf Scald,0.998314,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01419.jpg,Rice Blast,Rice Blast,0.974086,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01438.jpg,Rice Blast,Rice Blast,0.988223,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01440.jpg,Rice Blast,Rice Blast,0.994301,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01443.jpg,Rice Blast,Leaf Scald,0.777139,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01445.jpg,Rice Blast,Rice Blast,0.972932,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01457.jpg,Rice Blast,Rice Blast,0.997662,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01459.jpg,Rice Blast,Rice Blast,0.953893,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01470.jpg,Rice Blast,Rice Blast,0.996355,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01480.jpg,Rice Blast,Rice Blast,0.989613,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01484.jpg,Rice Blast,Insect,0.902687,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01486.jpg,Rice Blast,Rice Blast,0.961157,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01493.jpg,Rice Blast,Rice Blast,0.965109,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01494.jpg,Rice Blast,Rice Blast,0.997484,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01502.jpg,Rice Blast,Healthy,0.969763,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01507.jpg,Rice Blast,Rice Blast,0.9828,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01508.jpg,Rice Blast,Rice Blast,0.923958,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01512.jpg,Rice Blast,Rice Blast,0.98835,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01516.jpg,Rice Blast,Rice Blast,0.998183,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01517.jpg,Rice Blast,Rice Blast,0.753576,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01527.jpg,Rice Blast,Rice Blast,0.989989,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01540.jpg,Rice Blast,Rice Blast,0.993127,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01555.jpg,Rice Blast,Rice Blast,0.994871,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01559.jpg,Rice Blast,Rice Blast,0.994064,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01572.jpg,Rice Blast,Leaf Scald,0.760581,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01576.jpg,Rice Blast,Rice Blast,0.747186,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01579.jpg,Rice Blast,Rice Blast,0.894492,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01580.jpg,Rice Blast,Rice Blast,0.648913,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01588.jpg,Rice Blast,Rice Tungro,0.480458,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01609.jpg,Rice Blast,Rice Blast,0.985111,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01616.jpg,Rice Blast,Healthy,0.568851,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01627.jpg,Rice Blast,Rice Blast,0.671096,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01629.jpg,Rice Blast,Rice Blast,0.99864,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01630.jpg,Rice Blast,Rice Blast,0.996007,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01633.jpg,Rice Blast,Rice Blast,0.999689,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01636.jpg,Rice Blast,Healthy,0.987668,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01637.jpg,Rice Blast,Rice Blast,0.851672,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01638.jpg,Rice Blast,Rice Blast,0.920113,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01641.jpg,Rice Blast,Rice Blast,0.681087,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01646.jpg,Rice Blast,Rice Blast,0.680091,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01647.jpg,Rice Blast,Rice Blast,0.997902,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01651.jpg,Rice Blast,Rice Stripes,0.333706,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01663.jpg,Rice Blast,Healthy,0.899003,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01665.jpg,Rice Blast,Rice Blast,0.832903,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01682.jpg,Rice Blast,Rice Blast,0.721089,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01683.jpg,Rice Blast,Rice Blast,0.995631,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01684.jpg,Rice Blast,Rice Blast,0.952629,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01686.jpg,Rice Blast,Healthy,0.718911,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01687.jpg,Rice Blast,Rice Blast,0.564675,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01689.jpg,Rice Blast,Rice Blast,0.982877,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01694.jpg,Rice Blast,Rice Blast,0.996679,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01697.jpg,Rice Blast,Rice Blast,0.990332,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01709.jpg,Rice Blast,Rice Blast,0.914168,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01713.jpg,Rice Blast,Rice Blast,0.960641,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01735.jpg,Rice Blast,Rice Blast,0.851209,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01736.jpg,Rice Blast,Healthy,0.98159,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01745.jpg,Rice Blast,Rice Blast,0.681748,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01757.jpg,Rice Blast,Rice Blast,0.991943,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01761.jpg,Rice Blast,Healthy,0.498489,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01765.jpg,Rice Blast,Rice Blast,0.620252,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01776.jpg,Rice Blast,Rice Blast,0.86952,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01780.jpg,Rice Blast,Healthy,0.371216,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01783.jpg,Rice Blast,Rice Blast,0.996854,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01786.jpg,Rice Blast,Rice Blast,0.98909,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01792.jpg,Rice Blast,Rice Blast,0.997505,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01800.jpg,Rice Blast,Rice Blast,0.995458,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01801.jpg,Rice Blast,Rice Blast,0.986205,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01802.jpg,Rice Blast,Rice Blast,0.765807,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01818.jpg,Rice Blast,Rice Leaffolder,0.90559,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01823.jpg,Rice Blast,Healthy,0.546169,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01842.jpg,Rice Blast,Rice Stripes,0.585764,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01845.jpg,Rice Blast,Rice Blast,0.933452,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01872.jpg,Rice Blast,Rice Stripes,0.856279,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01877.jpg,Rice Blast,Rice Blast,0.990067,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01882.jpg,Rice Blast,Rice Blast,0.999153,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01883.jpg,Rice Blast,Rice Blast,0.62155,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01886.jpg,Rice Blast,Rice Blast,0.99399,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01924.jpg,Rice Blast,Leaf Scald,0.461655,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01930.jpg,Rice Blast,Rice Stripes,0.841343,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01959.jpg,Rice Blast,Rice Blast,0.97897,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01962.jpg,Rice Blast,Rice Blast,0.990812,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01964.jpg,Rice Blast,Rice Blast,0.971834,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01971.jpg,Rice Blast,Rice Blast,0.787335,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01978.jpg,Rice Blast,Healthy,0.795714,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01983.jpg,Rice Blast,Rice Blast,0.993106,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01987.jpg,Rice Blast,Rice Tungro,0.629638,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_01993.jpg,Rice Blast,Healthy,0.533667,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02004.jpg,Rice Blast,Rice Blast,0.990225,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02016.jpg,Rice Blast,Rice Blast,0.998706,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02017.jpg,Rice Blast,Rice Blast,0.924477,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02029.jpg,Rice Blast,Rice Blast,0.870167,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02031.jpg,Rice Blast,Rice Blast,0.817212,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02046.jpg,Rice Blast,Rice Blast,0.752296,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02067.jpg,Rice Blast,Rice Blast,0.996732,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02069.jpg,Rice Blast,Rice Blast,0.973994,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02075.jpg,Rice Blast,Rice Blast,0.996355,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02078.jpg,Rice Blast,Leaf Scald,0.483292,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02080.jpg,Rice Blast,Rice Blast,0.980652,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02088.jpg,Rice Blast,Rice Blast,0.972058,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02092.jpg,Rice Blast,Rice Blast,0.696321,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02096.jpg,Rice Blast,Rice Blast,0.999805,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02097.jpg,Rice Blast,Rice Blast,0.996891,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02100.jpg,Rice Blast,Rice Blast,0.837941,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02101.jpg,Rice Blast,Rice Blast,0.890838,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02102.jpg,Rice Blast,Rice Blast,0.810116,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Blast\rice_02104.jpg,Rice Blast,Rice Blast,0.893364,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01167.jpg,Rice Leaffolder,Healthy,0.429094,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01172.jpg,Rice Leaffolder,Rice Leaffolder,0.981313,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01173.jpg,Rice Leaffolder,Rice Leaffolder,0.998753,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01174.jpg,Rice Leaffolder,Rice Leaffolder,0.999006,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01188.jpg,Rice Leaffolder,Rice Leaffolder,0.999671,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01189.jpg,Rice Leaffolder,Rice Leaffolder,0.94246,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01192.jpg,Rice Leaffolder,Rice Leaffolder,0.998128,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01194.jpg,Rice Leaffolder,Leaf Scald,0.661192,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01201.jpg,Rice Leaffolder,Rice Leaffolder,0.997349,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01216.jpg,Rice Leaffolder,Rice Leaffolder,0.997815,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01221.jpg,Rice Leaffolder,Leaf Scald,0.688505,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01222.jpg,Rice Leaffolder,Rice Leaffolder,0.960115,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01223.jpg,Rice Leaffolder,Rice Stripes,0.912671,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01225.jpg,Rice Leaffolder,Rice Leaffolder,0.698347,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01228.jpg,Rice Leaffolder,Rice Leaffolder,0.873684,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01236.jpg,Rice Leaffolder,Rice Leaffolder,0.851457,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01237.jpg,Rice Leaffolder,Rice Leaffolder,0.332892,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01273.jpg,Rice Leaffolder,Leaf Scald,0.763167,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01274.jpg,Rice Leaffolder,Rice Leaffolder,0.992438,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01280.jpg,Rice Leaffolder,Rice Leaffolder,0.633398,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01295.jpg,Rice Leaffolder,Rice Leaffolder,0.993101,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01305.jpg,Rice Leaffolder,Rice Leaffolder,0.983184,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01309.jpg,Rice Leaffolder,Rice Leaffolder,0.975685,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01316.jpg,Rice Leaffolder,Rice Leaffolder,0.952868,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01317.jpg,Rice Leaffolder,Leaf Scald,0.929149,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01320.jpg,Rice Leaffolder,Rice Stripes,0.489058,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01329.jpg,Rice Leaffolder,Rice Leaffolder,0.872206,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01332.jpg,Rice Leaffolder,Rice Leaffolder,0.463956,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01339.jpg,Rice Leaffolder,Rice Leaffolder,0.999987,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01345.jpg,Rice Leaffolder,Rice Leaffolder,0.934236,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01349.jpg,Rice Leaffolder,Rice Blast,0.567764,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01354.jpg,Rice Leaffolder,Rice Leaffolder,0.907669,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01355.jpg,Rice Leaffolder,Rice Leaffolder,0.976733,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01373.jpg,Rice Leaffolder,Rice Stripes,0.30599,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01394.jpg,Rice Leaffolder,Rice Blast,0.473179,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01399.jpg,Rice Leaffolder,Rice Leaffolder,0.998147,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01409.jpg,Rice Leaffolder,Rice Leaffolder,0.999945,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Leaffolder\rice_01410.jpg,Rice Leaffolder,Rice Leaffolder,0.999111,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00885.jpg,Rice Stripes,Rice Leaffolder,0.364105,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00890.jpg,Rice Stripes,Rice Tungro,0.430047,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00896.jpg,Rice Stripes,Rice Stripes,0.571034,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00899.jpg,Rice Stripes,Leaf Scald,0.780484,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00900.jpg,Rice Stripes,Rice Stripes,0.933163,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00907.jpg,Rice Stripes,Rice Stripes,0.796383,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00923.jpg,Rice Stripes,Rice Stripes,0.487494,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00924.jpg,Rice Stripes,Rice Stripes,0.573966,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00928.jpg,Rice Stripes,Rice Tungro,0.839652,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00934.jpg,Rice Stripes,Insect,0.995391,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00936.jpg,Rice Stripes,Rice Stripes,0.964403,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00939.jpg,Rice Stripes,Rice Stripes,0.584688,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00940.jpg,Rice Stripes,Healthy,0.950392,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00941.jpg,Rice Stripes,Rice Stripes,0.604052,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00943.jpg,Rice Stripes,Leaf Scald,0.52477,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00955.jpg,Rice Stripes,Rice Stripes,0.725554,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00971.jpg,Rice Stripes,Rice Stripes,0.995554,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00991.jpg,Rice Stripes,Rice Stripes,0.9913,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00992.jpg,Rice Stripes,Rice Stripes,0.85943,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_00998.jpg,Rice Stripes,Rice Stripes,0.568686,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01009.jpg,Rice Stripes,Rice Blast,0.740344,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01013.jpg,Rice Stripes,Leaf Scald,0.795371,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01023.jpg,Rice Stripes,Rice Stripes,0.669868,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01024.jpg,Rice Stripes,Rice Stripes,0.724136,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01027.jpg,Rice Stripes,Rice Stripes,0.543333,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01034.jpg,Rice Stripes,Healthy,0.977686,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01038.jpg,Rice Stripes,Leaf Scald,0.780484,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01050.jpg,Rice Stripes,Rice Blast,0.681323,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01062.jpg,Rice Stripes,Rice Stripes,0.999554,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01063.jpg,Rice Stripes,Rice Tungro,0.473272,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01067.jpg,Rice Stripes,Rice Stripes,0.88667,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01078.jpg,Rice Stripes,Rice Stripes,0.870417,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01079.jpg,Rice Stripes,Leaf Scald,0.448735,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01090.jpg,Rice Stripes,Rice Stripes,0.539302,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01091.jpg,Rice Stripes,Rice Stripes,0.986122,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01100.jpg,Rice Stripes,Rice Stripes,0.884406,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01106.jpg,Rice Stripes,Rice Stripes,0.921828,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01122.jpg,Rice Stripes,Rice Stripes,0.98293,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01137.jpg,Rice Stripes,Leaf Scald,0.951412,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01144.jpg,Rice Stripes,Rice Stripes,0.870892,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Stripes\rice_01145.jpg,Rice Stripes,Rice Stripes,0.99986,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02110.jpg,Rice Tungro,Rice Tungro,0.436638,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02115.jpg,Rice Tungro,Rice Tungro,0.435752,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02116.jpg,Rice Tungro,Rice Stripes,0.603581,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02117.jpg,Rice Tungro,Rice Blast,0.454484,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02131.jpg,Rice Tungro,Rice Tungro,0.962688,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02132.jpg,Rice Tungro,Rice Tungro,0.947075,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02135.jpg,Rice Tungro,Rice Stripes,0.773696,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02137.jpg,Rice Tungro,Leaf Scald,0.896762,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02144.jpg,Rice Tungro,Rice Tungro,0.977541,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02159.jpg,Rice Tungro,Healthy,0.893208,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02164.jpg,Rice Tungro,Rice Blast,0.670912,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02165.jpg,Rice Tungro,Healthy,0.473004,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02166.jpg,Rice Tungro,Rice Tungro,0.512428,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02168.jpg,Rice Tungro,Rice Tungro,0.910472,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02171.jpg,Rice Tungro,Leaf Scald,0.90185,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02179.jpg,Rice Tungro,Rice Tungro,0.861915,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02180.jpg,Rice Tungro,Rice Tungro,0.948986,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02216.jpg,Rice Tungro,Rice Tungro,0.591916,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02217.jpg,Rice Tungro,Rice Tungro,0.980276,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02223.jpg,Rice Tungro,Rice Tungro,0.669858,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02238.jpg,Rice Tungro,Rice Blast,0.730268,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02248.jpg,Rice Tungro,Rice Tungro,0.902038,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02252.jpg,Rice Tungro,Healthy,0.910072,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02259.jpg,Rice Tungro,Rice Tungro,0.947953,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02260.jpg,Rice Tungro,Rice Tungro,0.567565,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02263.jpg,Rice Tungro,Rice Tungro,0.613524,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02272.jpg,Rice Tungro,Rice Tungro,0.725532,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02275.jpg,Rice Tungro,Leaf Scald,0.451928,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02282.jpg,Rice Tungro,Rice Tungro,0.994861,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02288.jpg,Rice Tungro,Rice Tungro,0.777298,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02292.jpg,Rice Tungro,Rice Tungro,0.727935,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02297.jpg,Rice Tungro,Rice Tungro,0.979233,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02298.jpg,Rice Tungro,Rice Blast,0.964842,False
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02303.jpg,Rice Tungro,Rice Tungro,0.590904,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02335.jpg,Rice Tungro,Rice Tungro,0.399325,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02344.jpg,Rice Tungro,Rice Tungro,0.830742,True
-C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\rice\disease_split\test\Rice Tungro\rice_02345.jpg,Rice Tungro,Rice Blast,0.496491,False
+data\rice\disease_split\test\Healthy\rice_00287.jpg,Healthy,Healthy,0.919466,True
+data\rice\disease_split\test\Healthy\rice_00306.jpg,Healthy,Healthy,0.994232,True
+data\rice\disease_split\test\Healthy\rice_00308.jpg,Healthy,Healthy,0.991919,True
+data\rice\disease_split\test\Healthy\rice_00311.jpg,Healthy,Healthy,0.983846,True
+data\rice\disease_split\test\Healthy\rice_00313.jpg,Healthy,Healthy,0.995485,True
+data\rice\disease_split\test\Healthy\rice_00325.jpg,Healthy,Healthy,0.986242,True
+data\rice\disease_split\test\Healthy\rice_00327.jpg,Healthy,Healthy,0.945101,True
+data\rice\disease_split\test\Healthy\rice_00338.jpg,Healthy,Healthy,0.980579,True
+data\rice\disease_split\test\Healthy\rice_00348.jpg,Healthy,Healthy,0.974239,True
+data\rice\disease_split\test\Healthy\rice_00352.jpg,Healthy,Healthy,0.977948,True
+data\rice\disease_split\test\Healthy\rice_00354.jpg,Healthy,Healthy,0.997266,True
+data\rice\disease_split\test\Healthy\rice_00361.jpg,Healthy,Healthy,0.991018,True
+data\rice\disease_split\test\Healthy\rice_00362.jpg,Healthy,Healthy,0.854788,True
+data\rice\disease_split\test\Healthy\rice_00370.jpg,Healthy,Healthy,0.966329,True
+data\rice\disease_split\test\Healthy\rice_00375.jpg,Healthy,Healthy,0.997473,True
+data\rice\disease_split\test\Healthy\rice_00376.jpg,Healthy,Healthy,0.924296,True
+data\rice\disease_split\test\Healthy\rice_00380.jpg,Healthy,Healthy,0.951476,True
+data\rice\disease_split\test\Healthy\rice_00384.jpg,Healthy,Healthy,0.645334,True
+data\rice\disease_split\test\Healthy\rice_00385.jpg,Healthy,Healthy,0.820394,True
+data\rice\disease_split\test\Healthy\rice_00395.jpg,Healthy,Rice Stripes,0.70878,False
+data\rice\disease_split\test\Healthy\rice_00408.jpg,Healthy,Healthy,0.851632,True
+data\rice\disease_split\test\Healthy\rice_00423.jpg,Healthy,Healthy,0.951165,True
+data\rice\disease_split\test\Healthy\rice_00427.jpg,Healthy,Healthy,0.99443,True
+data\rice\disease_split\test\Healthy\rice_00440.jpg,Healthy,Healthy,0.990874,True
+data\rice\disease_split\test\Healthy\rice_00444.jpg,Healthy,Healthy,0.99406,True
+data\rice\disease_split\test\Healthy\rice_00447.jpg,Healthy,Healthy,0.418896,True
+data\rice\disease_split\test\Healthy\rice_00448.jpg,Healthy,Healthy,0.8153,True
+data\rice\disease_split\test\Healthy\rice_00456.jpg,Healthy,Healthy,0.98193,True
+data\rice\disease_split\test\Healthy\rice_00477.jpg,Healthy,Healthy,0.932576,True
+data\rice\disease_split\test\Healthy\rice_00484.jpg,Healthy,Healthy,0.999334,True
+data\rice\disease_split\test\Healthy\rice_00495.jpg,Healthy,Rice Blast,0.977641,False
+data\rice\disease_split\test\Healthy\rice_00497.jpg,Healthy,Healthy,0.767528,True
+data\rice\disease_split\test\Healthy\rice_00498.jpg,Healthy,Healthy,0.99268,True
+data\rice\disease_split\test\Healthy\rice_00501.jpg,Healthy,Healthy,0.993174,True
+data\rice\disease_split\test\Healthy\rice_00504.jpg,Healthy,Healthy,0.486626,True
+data\rice\disease_split\test\Healthy\rice_00505.jpg,Healthy,Rice Tungro,0.868054,False
+data\rice\disease_split\test\Healthy\rice_00506.jpg,Healthy,Healthy,0.488864,True
+data\rice\disease_split\test\Healthy\rice_00509.jpg,Healthy,Healthy,0.995688,True
+data\rice\disease_split\test\Healthy\rice_00514.jpg,Healthy,Healthy,0.625648,True
+data\rice\disease_split\test\Healthy\rice_00515.jpg,Healthy,Healthy,0.980318,True
+data\rice\disease_split\test\Healthy\rice_00519.jpg,Healthy,Healthy,0.770731,True
+data\rice\disease_split\test\Healthy\rice_00531.jpg,Healthy,Healthy,0.969314,True
+data\rice\disease_split\test\Healthy\rice_00533.jpg,Healthy,Healthy,0.997539,True
+data\rice\disease_split\test\Healthy\rice_00550.jpg,Healthy,Healthy,0.964756,True
+data\rice\disease_split\test\Healthy\rice_00551.jpg,Healthy,Rice Stripes,0.782105,False
+data\rice\disease_split\test\Healthy\rice_00552.jpg,Healthy,Healthy,0.991372,True
+data\rice\disease_split\test\Healthy\rice_00554.jpg,Healthy,Healthy,0.995963,True
+data\rice\disease_split\test\Healthy\rice_00555.jpg,Healthy,Healthy,0.981329,True
+data\rice\disease_split\test\Healthy\rice_00557.jpg,Healthy,Healthy,0.690787,True
+data\rice\disease_split\test\Healthy\rice_00562.jpg,Healthy,Healthy,0.992345,True
+data\rice\disease_split\test\Healthy\rice_00565.jpg,Healthy,Healthy,0.95614,True
+data\rice\disease_split\test\Healthy\rice_00577.jpg,Healthy,Healthy,0.999905,True
+data\rice\disease_split\test\Healthy\rice_00581.jpg,Healthy,Healthy,0.998729,True
+data\rice\disease_split\test\Healthy\rice_00603.jpg,Healthy,Healthy,0.995444,True
+data\rice\disease_split\test\Healthy\rice_00604.jpg,Healthy,Healthy,0.994452,True
+data\rice\disease_split\test\Healthy\rice_00613.jpg,Healthy,Healthy,0.99401,True
+data\rice\disease_split\test\Healthy\rice_00625.jpg,Healthy,Healthy,0.988565,True
+data\rice\disease_split\test\Healthy\rice_00629.jpg,Healthy,Healthy,0.997732,True
+data\rice\disease_split\test\Healthy\rice_00633.jpg,Healthy,Healthy,0.992494,True
+data\rice\disease_split\test\Healthy\rice_00644.jpg,Healthy,Rice Blast,0.917937,False
+data\rice\disease_split\test\Healthy\rice_00648.jpg,Healthy,Rice Blast,0.879561,False
+data\rice\disease_split\test\Healthy\rice_00651.jpg,Healthy,Rice Tungro,0.977621,False
+data\rice\disease_split\test\Healthy\rice_00654.jpg,Healthy,Healthy,0.999209,True
+data\rice\disease_split\test\Healthy\rice_00660.jpg,Healthy,Leaf Scald,0.578986,False
+data\rice\disease_split\test\Healthy\rice_00668.jpg,Healthy,Healthy,0.981133,True
+data\rice\disease_split\test\Healthy\rice_00669.jpg,Healthy,Healthy,0.994393,True
+data\rice\disease_split\test\Healthy\rice_00670.jpg,Healthy,Healthy,0.971576,True
+data\rice\disease_split\test\Healthy\rice_00686.jpg,Healthy,Rice Blast,0.654273,False
+data\rice\disease_split\test\Healthy\rice_00691.jpg,Healthy,Healthy,0.609432,True
+data\rice\disease_split\test\Healthy\rice_00710.jpg,Healthy,Healthy,0.974354,True
+data\rice\disease_split\test\Healthy\rice_00713.jpg,Healthy,Healthy,0.957269,True
+data\rice\disease_split\test\Healthy\rice_00740.jpg,Healthy,Healthy,0.992129,True
+data\rice\disease_split\test\Healthy\rice_00745.jpg,Healthy,Healthy,0.975977,True
+data\rice\disease_split\test\Healthy\rice_00750.jpg,Healthy,Healthy,0.945251,True
+data\rice\disease_split\test\Healthy\rice_00751.jpg,Healthy,Healthy,0.756842,True
+data\rice\disease_split\test\Healthy\rice_00754.jpg,Healthy,Healthy,0.910611,True
+data\rice\disease_split\test\Healthy\rice_00792.jpg,Healthy,Healthy,0.993104,True
+data\rice\disease_split\test\Healthy\rice_00798.jpg,Healthy,Healthy,0.998951,True
+data\rice\disease_split\test\Healthy\rice_00830.jpg,Healthy,Healthy,0.757333,True
+data\rice\disease_split\test\Healthy\rice_00839.jpg,Healthy,Healthy,0.984255,True
+data\rice\disease_split\test\Healthy\rice_00849.jpg,Healthy,Rice Blast,0.540938,False
+data\rice\disease_split\test\Healthy\rice_00855.jpg,Healthy,Rice Blast,0.94274,False
+data\rice\disease_split\test\Healthy\rice_00860.jpg,Healthy,Healthy,0.975728,True
+data\rice\disease_split\test\Healthy\rice_00866.jpg,Healthy,Healthy,0.845958,True
+data\rice\disease_split\test\Healthy\rice_00869.jpg,Healthy,Healthy,0.999671,True
+data\rice\disease_split\test\Healthy\rice_00873.jpg,Healthy,Rice Blast,0.756189,False
+data\rice\disease_split\test\Healthy\rice_00874.jpg,Healthy,Healthy,0.965648,True
+data\rice\disease_split\test\Healthy\rice_00876.jpg,Healthy,Healthy,0.971268,True
+data\rice\disease_split\test\Healthy\rice_00877.jpg,Healthy,Healthy,0.97523,True
+data\rice\disease_split\test\Healthy\rice_00878.jpg,Healthy,Healthy,0.927705,True
+data\rice\disease_split\test\Healthy\rice_00880.jpg,Healthy,Healthy,0.965652,True
+data\rice\disease_split\test\Insect\rice_00003.jpg,Insect,Insect,0.996612,True
+data\rice\disease_split\test\Insect\rice_00011.jpg,Insect,Insect,0.836338,True
+data\rice\disease_split\test\Insect\rice_00012.jpg,Insect,Insect,0.55801,True
+data\rice\disease_split\test\Insect\rice_00013.jpg,Insect,Insect,0.998329,True
+data\rice\disease_split\test\Insect\rice_00015.jpg,Insect,Insect,0.63814,True
+data\rice\disease_split\test\Insect\rice_00016.jpg,Insect,Insect,0.999553,True
+data\rice\disease_split\test\Insect\rice_00023.jpg,Insect,Insect,0.999548,True
+data\rice\disease_split\test\Insect\rice_00024.jpg,Insect,Healthy,0.678618,False
+data\rice\disease_split\test\Insect\rice_00026.jpg,Insect,Insect,0.999979,True
+data\rice\disease_split\test\Insect\rice_00039.jpg,Insect,Insect,0.999999,True
+data\rice\disease_split\test\Insect\rice_00044.jpg,Insect,Insect,0.858657,True
+data\rice\disease_split\test\Insect\rice_00047.jpg,Insect,Insect,0.999869,True
+data\rice\disease_split\test\Insect\rice_00052.jpg,Insect,Insect,0.981099,True
+data\rice\disease_split\test\Insect\rice_00055.jpg,Insect,Insect,0.99168,True
+data\rice\disease_split\test\Insect\rice_00057.jpg,Insect,Insect,0.999343,True
+data\rice\disease_split\test\Insect\rice_00067.jpg,Insect,Insect,0.990257,True
+data\rice\disease_split\test\Insect\rice_00071.jpg,Insect,Insect,0.998353,True
+data\rice\disease_split\test\Insect\rice_00081.jpg,Insect,Insect,0.62885,True
+data\rice\disease_split\test\Insect\rice_00086.jpg,Insect,Insect,0.432113,True
+data\rice\disease_split\test\Insect\rice_00088.jpg,Insect,Insect,0.981912,True
+data\rice\disease_split\test\Insect\rice_00091.jpg,Insect,Insect,0.996238,True
+data\rice\disease_split\test\Insect\rice_00097.jpg,Insect,Insect,0.999705,True
+data\rice\disease_split\test\Insect\rice_00101.jpg,Insect,Rice Tungro,0.524624,False
+data\rice\disease_split\test\Insect\rice_00111.jpg,Insect,Insect,0.984434,True
+data\rice\disease_split\test\Insect\rice_00112.jpg,Insect,Insect,0.978188,True
+data\rice\disease_split\test\Insect\rice_00114.jpg,Insect,Insect,0.999949,True
+data\rice\disease_split\test\Insect\rice_00119.jpg,Insect,Rice Blast,0.626115,False
+data\rice\disease_split\test\Insect\rice_00125.jpg,Insect,Insect,0.999992,True
+data\rice\disease_split\test\Insect\rice_00140.jpg,Insect,Insect,0.999189,True
+data\rice\disease_split\test\Insect\rice_00142.jpg,Insect,Insect,0.842933,True
+data\rice\disease_split\test\Insect\rice_00154.jpg,Insect,Healthy,0.605019,False
+data\rice\disease_split\test\Insect\rice_00174.jpg,Insect,Insect,0.995261,True
+data\rice\disease_split\test\Insect\rice_00186.jpg,Insect,Rice Leaffolder,0.644795,False
+data\rice\disease_split\test\Insect\rice_00195.jpg,Insect,Insect,0.989884,True
+data\rice\disease_split\test\Insect\rice_00206.jpg,Insect,Insect,0.999947,True
+data\rice\disease_split\test\Insect\rice_00214.jpg,Insect,Insect,0.995953,True
+data\rice\disease_split\test\Insect\rice_00216.jpg,Insect,Insect,0.72673,True
+data\rice\disease_split\test\Insect\rice_00229.jpg,Insect,Rice Tungro,0.890096,False
+data\rice\disease_split\test\Insect\rice_00245.jpg,Insect,Insect,0.573318,True
+data\rice\disease_split\test\Insect\rice_00257.jpg,Insect,Insect,0.984718,True
+data\rice\disease_split\test\Insect\rice_00258.jpg,Insect,Insect,0.891267,True
+data\rice\disease_split\test\Insect\rice_00260.jpg,Insect,Insect,0.473575,True
+data\rice\disease_split\test\Insect\rice_00272.jpg,Insect,Insect,0.798869,True
+data\rice\disease_split\test\Leaf Scald\rice_02351.jpg,Leaf Scald,Leaf Scald,0.502575,True
+data\rice\disease_split\test\Leaf Scald\rice_02360.jpg,Leaf Scald,Rice Stripes,0.306139,False
+data\rice\disease_split\test\Leaf Scald\rice_02361.jpg,Leaf Scald,Rice Stripes,0.573387,False
+data\rice\disease_split\test\Leaf Scald\rice_02363.jpg,Leaf Scald,Leaf Scald,0.963362,True
+data\rice\disease_split\test\Leaf Scald\rice_02364.jpg,Leaf Scald,Leaf Scald,0.999933,True
+data\rice\disease_split\test\Leaf Scald\rice_02370.jpg,Leaf Scald,Insect,0.66633,False
+data\rice\disease_split\test\Leaf Scald\rice_02388.jpg,Leaf Scald,Leaf Scald,0.913235,True
+data\rice\disease_split\test\Leaf Scald\rice_02392.jpg,Leaf Scald,Leaf Scald,0.920059,True
+data\rice\disease_split\test\Leaf Scald\rice_02395.jpg,Leaf Scald,Leaf Scald,0.993319,True
+data\rice\disease_split\test\Leaf Scald\rice_02397.jpg,Leaf Scald,Rice Stripes,0.414434,False
+data\rice\disease_split\test\Leaf Scald\rice_02400.jpg,Leaf Scald,Leaf Scald,0.987238,True
+data\rice\disease_split\test\Leaf Scald\rice_02405.jpg,Leaf Scald,Leaf Scald,0.790568,True
+data\rice\disease_split\test\Leaf Scald\rice_02411.jpg,Leaf Scald,Leaf Scald,0.995682,True
+data\rice\disease_split\test\Leaf Scald\rice_02419.jpg,Leaf Scald,Rice Blast,0.856749,False
+data\rice\disease_split\test\Leaf Scald\rice_02427.jpg,Leaf Scald,Leaf Scald,0.864087,True
+data\rice\disease_split\test\Leaf Scald\rice_02429.jpg,Leaf Scald,Leaf Scald,0.958404,True
+data\rice\disease_split\test\Leaf Scald\rice_02449.jpg,Leaf Scald,Leaf Scald,0.896877,True
+data\rice\disease_split\test\Leaf Scald\rice_02458.jpg,Leaf Scald,Leaf Scald,0.994177,True
+data\rice\disease_split\test\Leaf Scald\rice_02459.jpg,Leaf Scald,Insect,0.543325,False
+data\rice\disease_split\test\Leaf Scald\rice_02460.jpg,Leaf Scald,Rice Tungro,0.61124,False
+data\rice\disease_split\test\Leaf Scald\rice_02462.jpg,Leaf Scald,Leaf Scald,0.731419,True
+data\rice\disease_split\test\Leaf Scald\rice_02467.jpg,Leaf Scald,Leaf Scald,0.838688,True
+data\rice\disease_split\test\Leaf Scald\rice_02473.jpg,Leaf Scald,Rice Stripes,0.494964,False
+data\rice\disease_split\test\Leaf Scald\rice_02483.jpg,Leaf Scald,Leaf Scald,0.981043,True
+data\rice\disease_split\test\Leaf Scald\rice_02488.jpg,Leaf Scald,Leaf Scald,0.721734,True
+data\rice\disease_split\test\Leaf Scald\rice_02490.jpg,Leaf Scald,Leaf Scald,0.598138,True
+data\rice\disease_split\test\Leaf Scald\rice_02498.jpg,Leaf Scald,Leaf Scald,0.984603,True
+data\rice\disease_split\test\Leaf Scald\rice_02520.jpg,Leaf Scald,Leaf Scald,0.578272,True
+data\rice\disease_split\test\Leaf Scald\rice_02522.jpg,Leaf Scald,Rice Stripes,0.39126,False
+data\rice\disease_split\test\Leaf Scald\rice_02524.jpg,Leaf Scald,Rice Stripes,0.537601,False
+data\rice\disease_split\test\Leaf Scald\rice_02531.jpg,Leaf Scald,Rice Stripes,0.531342,False
+data\rice\disease_split\test\Leaf Scald\rice_02533.jpg,Leaf Scald,Leaf Scald,0.945071,True
+data\rice\disease_split\test\Leaf Scald\rice_02541.jpg,Leaf Scald,Rice Tungro,0.368345,False
+data\rice\disease_split\test\Leaf Scald\rice_02542.jpg,Leaf Scald,Leaf Scald,0.906153,True
+data\rice\disease_split\test\Leaf Scald\rice_02562.jpg,Leaf Scald,Rice Leaffolder,0.900388,False
+data\rice\disease_split\test\Leaf Scald\rice_02564.jpg,Leaf Scald,Leaf Scald,0.96842,True
+data\rice\disease_split\test\Leaf Scald\rice_02577.jpg,Leaf Scald,Leaf Scald,0.982013,True
+data\rice\disease_split\test\Leaf Scald\rice_02583.jpg,Leaf Scald,Leaf Scald,0.985259,True
+data\rice\disease_split\test\Leaf Scald\rice_02606.jpg,Leaf Scald,Leaf Scald,0.936936,True
+data\rice\disease_split\test\Leaf Scald\rice_02622.jpg,Leaf Scald,Leaf Scald,0.923319,True
+data\rice\disease_split\test\Leaf Scald\rice_02627.jpg,Leaf Scald,Leaf Scald,0.530306,True
+data\rice\disease_split\test\Leaf Scald\rice_02630.jpg,Leaf Scald,Leaf Scald,0.938189,True
+data\rice\disease_split\test\Leaf Scald\rice_02635.jpg,Leaf Scald,Leaf Scald,0.975007,True
+data\rice\disease_split\test\Leaf Scald\rice_02643.jpg,Leaf Scald,Rice Tungro,0.85781,False
+data\rice\disease_split\test\Leaf Scald\rice_02649.jpg,Leaf Scald,Leaf Scald,0.94425,True
+data\rice\disease_split\test\Leaf Scald\rice_02650.jpg,Leaf Scald,Leaf Scald,0.832502,True
+data\rice\disease_split\test\Leaf Scald\rice_02656.jpg,Leaf Scald,Rice Stripes,0.456372,False
+data\rice\disease_split\test\Leaf Scald\rice_02657.jpg,Leaf Scald,Rice Leaffolder,0.909089,False
+data\rice\disease_split\test\Leaf Scald\rice_02664.jpg,Leaf Scald,Leaf Scald,0.970047,True
+data\rice\disease_split\test\Leaf Scald\rice_02669.jpg,Leaf Scald,Leaf Scald,0.820373,True
+data\rice\disease_split\test\Leaf Scald\rice_02675.jpg,Leaf Scald,Leaf Scald,0.984072,True
+data\rice\disease_split\test\Leaf Scald\rice_02680.jpg,Leaf Scald,Insect,0.656533,False
+data\rice\disease_split\test\Leaf Scald\rice_02694.jpg,Leaf Scald,Rice Leaffolder,0.638081,False
+data\rice\disease_split\test\Leaf Scald\rice_02705.jpg,Leaf Scald,Leaf Scald,0.924963,True
+data\rice\disease_split\test\Leaf Scald\rice_02707.jpg,Leaf Scald,Leaf Scald,0.695612,True
+data\rice\disease_split\test\Leaf Scald\rice_02714.jpg,Leaf Scald,Leaf Scald,0.61158,True
+data\rice\disease_split\test\Leaf Scald\rice_02725.jpg,Leaf Scald,Leaf Scald,0.480521,True
+data\rice\disease_split\test\Leaf Scald\rice_02727.jpg,Leaf Scald,Leaf Scald,0.993617,True
+data\rice\disease_split\test\Leaf Scald\rice_02734.jpg,Leaf Scald,Rice Tungro,0.697741,False
+data\rice\disease_split\test\Leaf Scald\rice_02750.jpg,Leaf Scald,Rice Leaffolder,0.999457,False
+data\rice\disease_split\test\Leaf Scald\rice_02753.jpg,Leaf Scald,Leaf Scald,0.864211,True
+data\rice\disease_split\test\Leaf Scald\rice_02756.jpg,Leaf Scald,Leaf Scald,0.7174,True
+data\rice\disease_split\test\Leaf Scald\rice_02759.jpg,Leaf Scald,Leaf Scald,0.998446,True
+data\rice\disease_split\test\Leaf Scald\rice_02765.jpg,Leaf Scald,Leaf Scald,0.998314,True
+data\rice\disease_split\test\Rice Blast\rice_01419.jpg,Rice Blast,Rice Blast,0.974086,True
+data\rice\disease_split\test\Rice Blast\rice_01438.jpg,Rice Blast,Rice Blast,0.988223,True
+data\rice\disease_split\test\Rice Blast\rice_01440.jpg,Rice Blast,Rice Blast,0.994301,True
+data\rice\disease_split\test\Rice Blast\rice_01443.jpg,Rice Blast,Leaf Scald,0.777139,False
+data\rice\disease_split\test\Rice Blast\rice_01445.jpg,Rice Blast,Rice Blast,0.972932,True
+data\rice\disease_split\test\Rice Blast\rice_01457.jpg,Rice Blast,Rice Blast,0.997662,True
+data\rice\disease_split\test\Rice Blast\rice_01459.jpg,Rice Blast,Rice Blast,0.953893,True
+data\rice\disease_split\test\Rice Blast\rice_01470.jpg,Rice Blast,Rice Blast,0.996355,True
+data\rice\disease_split\test\Rice Blast\rice_01480.jpg,Rice Blast,Rice Blast,0.989613,True
+data\rice\disease_split\test\Rice Blast\rice_01484.jpg,Rice Blast,Insect,0.902687,False
+data\rice\disease_split\test\Rice Blast\rice_01486.jpg,Rice Blast,Rice Blast,0.961157,True
+data\rice\disease_split\test\Rice Blast\rice_01493.jpg,Rice Blast,Rice Blast,0.965109,True
+data\rice\disease_split\test\Rice Blast\rice_01494.jpg,Rice Blast,Rice Blast,0.997484,True
+data\rice\disease_split\test\Rice Blast\rice_01502.jpg,Rice Blast,Healthy,0.969763,False
+data\rice\disease_split\test\Rice Blast\rice_01507.jpg,Rice Blast,Rice Blast,0.9828,True
+data\rice\disease_split\test\Rice Blast\rice_01508.jpg,Rice Blast,Rice Blast,0.923958,True
+data\rice\disease_split\test\Rice Blast\rice_01512.jpg,Rice Blast,Rice Blast,0.98835,True
+data\rice\disease_split\test\Rice Blast\rice_01516.jpg,Rice Blast,Rice Blast,0.998183,True
+data\rice\disease_split\test\Rice Blast\rice_01517.jpg,Rice Blast,Rice Blast,0.753576,True
+data\rice\disease_split\test\Rice Blast\rice_01527.jpg,Rice Blast,Rice Blast,0.989989,True
+data\rice\disease_split\test\Rice Blast\rice_01540.jpg,Rice Blast,Rice Blast,0.993127,True
+data\rice\disease_split\test\Rice Blast\rice_01555.jpg,Rice Blast,Rice Blast,0.994871,True
+data\rice\disease_split\test\Rice Blast\rice_01559.jpg,Rice Blast,Rice Blast,0.994064,True
+data\rice\disease_split\test\Rice Blast\rice_01572.jpg,Rice Blast,Leaf Scald,0.760581,False
+data\rice\disease_split\test\Rice Blast\rice_01576.jpg,Rice Blast,Rice Blast,0.747186,True
+data\rice\disease_split\test\Rice Blast\rice_01579.jpg,Rice Blast,Rice Blast,0.894492,True
+data\rice\disease_split\test\Rice Blast\rice_01580.jpg,Rice Blast,Rice Blast,0.648913,True
+data\rice\disease_split\test\Rice Blast\rice_01588.jpg,Rice Blast,Rice Tungro,0.480458,False
+data\rice\disease_split\test\Rice Blast\rice_01609.jpg,Rice Blast,Rice Blast,0.985111,True
+data\rice\disease_split\test\Rice Blast\rice_01616.jpg,Rice Blast,Healthy,0.568851,False
+data\rice\disease_split\test\Rice Blast\rice_01627.jpg,Rice Blast,Rice Blast,0.671096,True
+data\rice\disease_split\test\Rice Blast\rice_01629.jpg,Rice Blast,Rice Blast,0.99864,True
+data\rice\disease_split\test\Rice Blast\rice_01630.jpg,Rice Blast,Rice Blast,0.996007,True
+data\rice\disease_split\test\Rice Blast\rice_01633.jpg,Rice Blast,Rice Blast,0.999689,True
+data\rice\disease_split\test\Rice Blast\rice_01636.jpg,Rice Blast,Healthy,0.987668,False
+data\rice\disease_split\test\Rice Blast\rice_01637.jpg,Rice Blast,Rice Blast,0.851672,True
+data\rice\disease_split\test\Rice Blast\rice_01638.jpg,Rice Blast,Rice Blast,0.920113,True
+data\rice\disease_split\test\Rice Blast\rice_01641.jpg,Rice Blast,Rice Blast,0.681087,True
+data\rice\disease_split\test\Rice Blast\rice_01646.jpg,Rice Blast,Rice Blast,0.680091,True
+data\rice\disease_split\test\Rice Blast\rice_01647.jpg,Rice Blast,Rice Blast,0.997902,True
+data\rice\disease_split\test\Rice Blast\rice_01651.jpg,Rice Blast,Rice Stripes,0.333706,False
+data\rice\disease_split\test\Rice Blast\rice_01663.jpg,Rice Blast,Healthy,0.899003,False
+data\rice\disease_split\test\Rice Blast\rice_01665.jpg,Rice Blast,Rice Blast,0.832903,True
+data\rice\disease_split\test\Rice Blast\rice_01682.jpg,Rice Blast,Rice Blast,0.721089,True
+data\rice\disease_split\test\Rice Blast\rice_01683.jpg,Rice Blast,Rice Blast,0.995631,True
+data\rice\disease_split\test\Rice Blast\rice_01684.jpg,Rice Blast,Rice Blast,0.952629,True
+data\rice\disease_split\test\Rice Blast\rice_01686.jpg,Rice Blast,Healthy,0.718911,False
+data\rice\disease_split\test\Rice Blast\rice_01687.jpg,Rice Blast,Rice Blast,0.564675,True
+data\rice\disease_split\test\Rice Blast\rice_01689.jpg,Rice Blast,Rice Blast,0.982877,True
+data\rice\disease_split\test\Rice Blast\rice_01694.jpg,Rice Blast,Rice Blast,0.996679,True
+data\rice\disease_split\test\Rice Blast\rice_01697.jpg,Rice Blast,Rice Blast,0.990332,True
+data\rice\disease_split\test\Rice Blast\rice_01709.jpg,Rice Blast,Rice Blast,0.914168,True
+data\rice\disease_split\test\Rice Blast\rice_01713.jpg,Rice Blast,Rice Blast,0.960641,True
+data\rice\disease_split\test\Rice Blast\rice_01735.jpg,Rice Blast,Rice Blast,0.851209,True
+data\rice\disease_split\test\Rice Blast\rice_01736.jpg,Rice Blast,Healthy,0.98159,False
+data\rice\disease_split\test\Rice Blast\rice_01745.jpg,Rice Blast,Rice Blast,0.681748,True
+data\rice\disease_split\test\Rice Blast\rice_01757.jpg,Rice Blast,Rice Blast,0.991943,True
+data\rice\disease_split\test\Rice Blast\rice_01761.jpg,Rice Blast,Healthy,0.498489,False
+data\rice\disease_split\test\Rice Blast\rice_01765.jpg,Rice Blast,Rice Blast,0.620252,True
+data\rice\disease_split\test\Rice Blast\rice_01776.jpg,Rice Blast,Rice Blast,0.86952,True
+data\rice\disease_split\test\Rice Blast\rice_01780.jpg,Rice Blast,Healthy,0.371216,False
+data\rice\disease_split\test\Rice Blast\rice_01783.jpg,Rice Blast,Rice Blast,0.996854,True
+data\rice\disease_split\test\Rice Blast\rice_01786.jpg,Rice Blast,Rice Blast,0.98909,True
+data\rice\disease_split\test\Rice Blast\rice_01792.jpg,Rice Blast,Rice Blast,0.997505,True
+data\rice\disease_split\test\Rice Blast\rice_01800.jpg,Rice Blast,Rice Blast,0.995458,True
+data\rice\disease_split\test\Rice Blast\rice_01801.jpg,Rice Blast,Rice Blast,0.986205,True
+data\rice\disease_split\test\Rice Blast\rice_01802.jpg,Rice Blast,Rice Blast,0.765807,True
+data\rice\disease_split\test\Rice Blast\rice_01818.jpg,Rice Blast,Rice Leaffolder,0.90559,False
+data\rice\disease_split\test\Rice Blast\rice_01823.jpg,Rice Blast,Healthy,0.546169,False
+data\rice\disease_split\test\Rice Blast\rice_01842.jpg,Rice Blast,Rice Stripes,0.585764,False
+data\rice\disease_split\test\Rice Blast\rice_01845.jpg,Rice Blast,Rice Blast,0.933452,True
+data\rice\disease_split\test\Rice Blast\rice_01872.jpg,Rice Blast,Rice Stripes,0.856279,False
+data\rice\disease_split\test\Rice Blast\rice_01877.jpg,Rice Blast,Rice Blast,0.990067,True
+data\rice\disease_split\test\Rice Blast\rice_01882.jpg,Rice Blast,Rice Blast,0.999153,True
+data\rice\disease_split\test\Rice Blast\rice_01883.jpg,Rice Blast,Rice Blast,0.62155,True
+data\rice\disease_split\test\Rice Blast\rice_01886.jpg,Rice Blast,Rice Blast,0.99399,True
+data\rice\disease_split\test\Rice Blast\rice_01924.jpg,Rice Blast,Leaf Scald,0.461655,False
+data\rice\disease_split\test\Rice Blast\rice_01930.jpg,Rice Blast,Rice Stripes,0.841343,False
+data\rice\disease_split\test\Rice Blast\rice_01959.jpg,Rice Blast,Rice Blast,0.97897,True
+data\rice\disease_split\test\Rice Blast\rice_01962.jpg,Rice Blast,Rice Blast,0.990812,True
+data\rice\disease_split\test\Rice Blast\rice_01964.jpg,Rice Blast,Rice Blast,0.971834,True
+data\rice\disease_split\test\Rice Blast\rice_01971.jpg,Rice Blast,Rice Blast,0.787335,True
+data\rice\disease_split\test\Rice Blast\rice_01978.jpg,Rice Blast,Healthy,0.795714,False
+data\rice\disease_split\test\Rice Blast\rice_01983.jpg,Rice Blast,Rice Blast,0.993106,True
+data\rice\disease_split\test\Rice Blast\rice_01987.jpg,Rice Blast,Rice Tungro,0.629638,False
+data\rice\disease_split\test\Rice Blast\rice_01993.jpg,Rice Blast,Healthy,0.533667,False
+data\rice\disease_split\test\Rice Blast\rice_02004.jpg,Rice Blast,Rice Blast,0.990225,True
+data\rice\disease_split\test\Rice Blast\rice_02016.jpg,Rice Blast,Rice Blast,0.998706,True
+data\rice\disease_split\test\Rice Blast\rice_02017.jpg,Rice Blast,Rice Blast,0.924477,True
+data\rice\disease_split\test\Rice Blast\rice_02029.jpg,Rice Blast,Rice Blast,0.870167,True
+data\rice\disease_split\test\Rice Blast\rice_02031.jpg,Rice Blast,Rice Blast,0.817212,True
+data\rice\disease_split\test\Rice Blast\rice_02046.jpg,Rice Blast,Rice Blast,0.752296,True
+data\rice\disease_split\test\Rice Blast\rice_02067.jpg,Rice Blast,Rice Blast,0.996732,True
+data\rice\disease_split\test\Rice Blast\rice_02069.jpg,Rice Blast,Rice Blast,0.973994,True
+data\rice\disease_split\test\Rice Blast\rice_02075.jpg,Rice Blast,Rice Blast,0.996355,True
+data\rice\disease_split\test\Rice Blast\rice_02078.jpg,Rice Blast,Leaf Scald,0.483292,False
+data\rice\disease_split\test\Rice Blast\rice_02080.jpg,Rice Blast,Rice Blast,0.980652,True
+data\rice\disease_split\test\Rice Blast\rice_02088.jpg,Rice Blast,Rice Blast,0.972058,True
+data\rice\disease_split\test\Rice Blast\rice_02092.jpg,Rice Blast,Rice Blast,0.696321,True
+data\rice\disease_split\test\Rice Blast\rice_02096.jpg,Rice Blast,Rice Blast,0.999805,True
+data\rice\disease_split\test\Rice Blast\rice_02097.jpg,Rice Blast,Rice Blast,0.996891,True
+data\rice\disease_split\test\Rice Blast\rice_02100.jpg,Rice Blast,Rice Blast,0.837941,True
+data\rice\disease_split\test\Rice Blast\rice_02101.jpg,Rice Blast,Rice Blast,0.890838,True
+data\rice\disease_split\test\Rice Blast\rice_02102.jpg,Rice Blast,Rice Blast,0.810116,True
+data\rice\disease_split\test\Rice Blast\rice_02104.jpg,Rice Blast,Rice Blast,0.893364,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01167.jpg,Rice Leaffolder,Healthy,0.429094,False
+data\rice\disease_split\test\Rice Leaffolder\rice_01172.jpg,Rice Leaffolder,Rice Leaffolder,0.981313,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01173.jpg,Rice Leaffolder,Rice Leaffolder,0.998753,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01174.jpg,Rice Leaffolder,Rice Leaffolder,0.999006,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01188.jpg,Rice Leaffolder,Rice Leaffolder,0.999671,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01189.jpg,Rice Leaffolder,Rice Leaffolder,0.94246,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01192.jpg,Rice Leaffolder,Rice Leaffolder,0.998128,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01194.jpg,Rice Leaffolder,Leaf Scald,0.661192,False
+data\rice\disease_split\test\Rice Leaffolder\rice_01201.jpg,Rice Leaffolder,Rice Leaffolder,0.997349,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01216.jpg,Rice Leaffolder,Rice Leaffolder,0.997815,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01221.jpg,Rice Leaffolder,Leaf Scald,0.688505,False
+data\rice\disease_split\test\Rice Leaffolder\rice_01222.jpg,Rice Leaffolder,Rice Leaffolder,0.960115,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01223.jpg,Rice Leaffolder,Rice Stripes,0.912671,False
+data\rice\disease_split\test\Rice Leaffolder\rice_01225.jpg,Rice Leaffolder,Rice Leaffolder,0.698347,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01228.jpg,Rice Leaffolder,Rice Leaffolder,0.873684,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01236.jpg,Rice Leaffolder,Rice Leaffolder,0.851457,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01237.jpg,Rice Leaffolder,Rice Leaffolder,0.332892,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01273.jpg,Rice Leaffolder,Leaf Scald,0.763167,False
+data\rice\disease_split\test\Rice Leaffolder\rice_01274.jpg,Rice Leaffolder,Rice Leaffolder,0.992438,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01280.jpg,Rice Leaffolder,Rice Leaffolder,0.633398,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01295.jpg,Rice Leaffolder,Rice Leaffolder,0.993101,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01305.jpg,Rice Leaffolder,Rice Leaffolder,0.983184,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01309.jpg,Rice Leaffolder,Rice Leaffolder,0.975685,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01316.jpg,Rice Leaffolder,Rice Leaffolder,0.952868,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01317.jpg,Rice Leaffolder,Leaf Scald,0.929149,False
+data\rice\disease_split\test\Rice Leaffolder\rice_01320.jpg,Rice Leaffolder,Rice Stripes,0.489058,False
+data\rice\disease_split\test\Rice Leaffolder\rice_01329.jpg,Rice Leaffolder,Rice Leaffolder,0.872206,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01332.jpg,Rice Leaffolder,Rice Leaffolder,0.463956,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01339.jpg,Rice Leaffolder,Rice Leaffolder,0.999987,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01345.jpg,Rice Leaffolder,Rice Leaffolder,0.934236,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01349.jpg,Rice Leaffolder,Rice Blast,0.567764,False
+data\rice\disease_split\test\Rice Leaffolder\rice_01354.jpg,Rice Leaffolder,Rice Leaffolder,0.907669,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01355.jpg,Rice Leaffolder,Rice Leaffolder,0.976733,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01373.jpg,Rice Leaffolder,Rice Stripes,0.30599,False
+data\rice\disease_split\test\Rice Leaffolder\rice_01394.jpg,Rice Leaffolder,Rice Blast,0.473179,False
+data\rice\disease_split\test\Rice Leaffolder\rice_01399.jpg,Rice Leaffolder,Rice Leaffolder,0.998147,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01409.jpg,Rice Leaffolder,Rice Leaffolder,0.999945,True
+data\rice\disease_split\test\Rice Leaffolder\rice_01410.jpg,Rice Leaffolder,Rice Leaffolder,0.999111,True
+data\rice\disease_split\test\Rice Stripes\rice_00885.jpg,Rice Stripes,Rice Leaffolder,0.364105,False
+data\rice\disease_split\test\Rice Stripes\rice_00890.jpg,Rice Stripes,Rice Tungro,0.430047,False
+data\rice\disease_split\test\Rice Stripes\rice_00896.jpg,Rice Stripes,Rice Stripes,0.571034,True
+data\rice\disease_split\test\Rice Stripes\rice_00899.jpg,Rice Stripes,Leaf Scald,0.780484,False
+data\rice\disease_split\test\Rice Stripes\rice_00900.jpg,Rice Stripes,Rice Stripes,0.933163,True
+data\rice\disease_split\test\Rice Stripes\rice_00907.jpg,Rice Stripes,Rice Stripes,0.796383,True
+data\rice\disease_split\test\Rice Stripes\rice_00923.jpg,Rice Stripes,Rice Stripes,0.487494,True
+data\rice\disease_split\test\Rice Stripes\rice_00924.jpg,Rice Stripes,Rice Stripes,0.573966,True
+data\rice\disease_split\test\Rice Stripes\rice_00928.jpg,Rice Stripes,Rice Tungro,0.839652,False
+data\rice\disease_split\test\Rice Stripes\rice_00934.jpg,Rice Stripes,Insect,0.995391,False
+data\rice\disease_split\test\Rice Stripes\rice_00936.jpg,Rice Stripes,Rice Stripes,0.964403,True
+data\rice\disease_split\test\Rice Stripes\rice_00939.jpg,Rice Stripes,Rice Stripes,0.584688,True
+data\rice\disease_split\test\Rice Stripes\rice_00940.jpg,Rice Stripes,Healthy,0.950392,False
+data\rice\disease_split\test\Rice Stripes\rice_00941.jpg,Rice Stripes,Rice Stripes,0.604052,True
+data\rice\disease_split\test\Rice Stripes\rice_00943.jpg,Rice Stripes,Leaf Scald,0.52477,False
+data\rice\disease_split\test\Rice Stripes\rice_00955.jpg,Rice Stripes,Rice Stripes,0.725554,True
+data\rice\disease_split\test\Rice Stripes\rice_00971.jpg,Rice Stripes,Rice Stripes,0.995554,True
+data\rice\disease_split\test\Rice Stripes\rice_00991.jpg,Rice Stripes,Rice Stripes,0.9913,True
+data\rice\disease_split\test\Rice Stripes\rice_00992.jpg,Rice Stripes,Rice Stripes,0.85943,True
+data\rice\disease_split\test\Rice Stripes\rice_00998.jpg,Rice Stripes,Rice Stripes,0.568686,True
+data\rice\disease_split\test\Rice Stripes\rice_01009.jpg,Rice Stripes,Rice Blast,0.740344,False
+data\rice\disease_split\test\Rice Stripes\rice_01013.jpg,Rice Stripes,Leaf Scald,0.795371,False
+data\rice\disease_split\test\Rice Stripes\rice_01023.jpg,Rice Stripes,Rice Stripes,0.669868,True
+data\rice\disease_split\test\Rice Stripes\rice_01024.jpg,Rice Stripes,Rice Stripes,0.724136,True
+data\rice\disease_split\test\Rice Stripes\rice_01027.jpg,Rice Stripes,Rice Stripes,0.543333,True
+data\rice\disease_split\test\Rice Stripes\rice_01034.jpg,Rice Stripes,Healthy,0.977686,False
+data\rice\disease_split\test\Rice Stripes\rice_01038.jpg,Rice Stripes,Leaf Scald,0.780484,False
+data\rice\disease_split\test\Rice Stripes\rice_01050.jpg,Rice Stripes,Rice Blast,0.681323,False
+data\rice\disease_split\test\Rice Stripes\rice_01062.jpg,Rice Stripes,Rice Stripes,0.999554,True
+data\rice\disease_split\test\Rice Stripes\rice_01063.jpg,Rice Stripes,Rice Tungro,0.473272,False
+data\rice\disease_split\test\Rice Stripes\rice_01067.jpg,Rice Stripes,Rice Stripes,0.88667,True
+data\rice\disease_split\test\Rice Stripes\rice_01078.jpg,Rice Stripes,Rice Stripes,0.870417,True
+data\rice\disease_split\test\Rice Stripes\rice_01079.jpg,Rice Stripes,Leaf Scald,0.448735,False
+data\rice\disease_split\test\Rice Stripes\rice_01090.jpg,Rice Stripes,Rice Stripes,0.539302,True
+data\rice\disease_split\test\Rice Stripes\rice_01091.jpg,Rice Stripes,Rice Stripes,0.986122,True
+data\rice\disease_split\test\Rice Stripes\rice_01100.jpg,Rice Stripes,Rice Stripes,0.884406,True
+data\rice\disease_split\test\Rice Stripes\rice_01106.jpg,Rice Stripes,Rice Stripes,0.921828,True
+data\rice\disease_split\test\Rice Stripes\rice_01122.jpg,Rice Stripes,Rice Stripes,0.98293,True
+data\rice\disease_split\test\Rice Stripes\rice_01137.jpg,Rice Stripes,Leaf Scald,0.951412,False
+data\rice\disease_split\test\Rice Stripes\rice_01144.jpg,Rice Stripes,Rice Stripes,0.870892,True
+data\rice\disease_split\test\Rice Stripes\rice_01145.jpg,Rice Stripes,Rice Stripes,0.99986,True
+data\rice\disease_split\test\Rice Tungro\rice_02110.jpg,Rice Tungro,Rice Tungro,0.436638,True
+data\rice\disease_split\test\Rice Tungro\rice_02115.jpg,Rice Tungro,Rice Tungro,0.435752,True
+data\rice\disease_split\test\Rice Tungro\rice_02116.jpg,Rice Tungro,Rice Stripes,0.603581,False
+data\rice\disease_split\test\Rice Tungro\rice_02117.jpg,Rice Tungro,Rice Blast,0.454484,False
+data\rice\disease_split\test\Rice Tungro\rice_02131.jpg,Rice Tungro,Rice Tungro,0.962688,True
+data\rice\disease_split\test\Rice Tungro\rice_02132.jpg,Rice Tungro,Rice Tungro,0.947075,True
+data\rice\disease_split\test\Rice Tungro\rice_02135.jpg,Rice Tungro,Rice Stripes,0.773696,False
+data\rice\disease_split\test\Rice Tungro\rice_02137.jpg,Rice Tungro,Leaf Scald,0.896762,False
+data\rice\disease_split\test\Rice Tungro\rice_02144.jpg,Rice Tungro,Rice Tungro,0.977541,True
+data\rice\disease_split\test\Rice Tungro\rice_02159.jpg,Rice Tungro,Healthy,0.893208,False
+data\rice\disease_split\test\Rice Tungro\rice_02164.jpg,Rice Tungro,Rice Blast,0.670912,False
+data\rice\disease_split\test\Rice Tungro\rice_02165.jpg,Rice Tungro,Healthy,0.473004,False
+data\rice\disease_split\test\Rice Tungro\rice_02166.jpg,Rice Tungro,Rice Tungro,0.512428,True
+data\rice\disease_split\test\Rice Tungro\rice_02168.jpg,Rice Tungro,Rice Tungro,0.910472,True
+data\rice\disease_split\test\Rice Tungro\rice_02171.jpg,Rice Tungro,Leaf Scald,0.90185,False
+data\rice\disease_split\test\Rice Tungro\rice_02179.jpg,Rice Tungro,Rice Tungro,0.861915,True
+data\rice\disease_split\test\Rice Tungro\rice_02180.jpg,Rice Tungro,Rice Tungro,0.948986,True
+data\rice\disease_split\test\Rice Tungro\rice_02216.jpg,Rice Tungro,Rice Tungro,0.591916,True
+data\rice\disease_split\test\Rice Tungro\rice_02217.jpg,Rice Tungro,Rice Tungro,0.980276,True
+data\rice\disease_split\test\Rice Tungro\rice_02223.jpg,Rice Tungro,Rice Tungro,0.669858,True
+data\rice\disease_split\test\Rice Tungro\rice_02238.jpg,Rice Tungro,Rice Blast,0.730268,False
+data\rice\disease_split\test\Rice Tungro\rice_02248.jpg,Rice Tungro,Rice Tungro,0.902038,True
+data\rice\disease_split\test\Rice Tungro\rice_02252.jpg,Rice Tungro,Healthy,0.910072,False
+data\rice\disease_split\test\Rice Tungro\rice_02259.jpg,Rice Tungro,Rice Tungro,0.947953,True
+data\rice\disease_split\test\Rice Tungro\rice_02260.jpg,Rice Tungro,Rice Tungro,0.567565,True
+data\rice\disease_split\test\Rice Tungro\rice_02263.jpg,Rice Tungro,Rice Tungro,0.613524,True
+data\rice\disease_split\test\Rice Tungro\rice_02272.jpg,Rice Tungro,Rice Tungro,0.725532,True
+data\rice\disease_split\test\Rice Tungro\rice_02275.jpg,Rice Tungro,Leaf Scald,0.451928,False
+data\rice\disease_split\test\Rice Tungro\rice_02282.jpg,Rice Tungro,Rice Tungro,0.994861,True
+data\rice\disease_split\test\Rice Tungro\rice_02288.jpg,Rice Tungro,Rice Tungro,0.777298,True
+data\rice\disease_split\test\Rice Tungro\rice_02292.jpg,Rice Tungro,Rice Tungro,0.727935,True
+data\rice\disease_split\test\Rice Tungro\rice_02297.jpg,Rice Tungro,Rice Tungro,0.979233,True
+data\rice\disease_split\test\Rice Tungro\rice_02298.jpg,Rice Tungro,Rice Blast,0.964842,False
+data\rice\disease_split\test\Rice Tungro\rice_02303.jpg,Rice Tungro,Rice Tungro,0.590904,True
+data\rice\disease_split\test\Rice Tungro\rice_02335.jpg,Rice Tungro,Rice Tungro,0.399325,True
+data\rice\disease_split\test\Rice Tungro\rice_02344.jpg,Rice Tungro,Rice Tungro,0.830742,True
+data\rice\disease_split\test\Rice Tungro\rice_02345.jpg,Rice Tungro,Rice Blast,0.496491,False

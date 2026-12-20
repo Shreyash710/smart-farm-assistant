@@ -8,7 +8,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
 ARCHIVE = (
-    Path(r"C:\Users\shrey\Downloads\ip102_v1.1-002.tar")
+    Path.home() / "Downloads" / "ip102_v1.1-002.tar"
 )
 
 OUTPUT_DIR = (

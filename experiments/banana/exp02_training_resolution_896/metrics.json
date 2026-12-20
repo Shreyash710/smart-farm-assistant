@@ -1,6 +1,6 @@
 {
   "experiment": "exp01_resolution",
-  "candidate_checkpoint": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project.worktrees\\end-to-end-scan-contract-testing\\experiments\\banana\\exp01_resolution\\run\\yolo11n_896\\weights\\best.pt",
+  "candidate_checkpoint": "experiments\\banana\\exp01_resolution\\run\\yolo11n_896\\weights\\best.pt",
   "candidate_sha256": "87a6899f5fb8a108fbce96533d0d9fca04f9d3935df47ee09c2721957eaccd12",
   "baseline_checkpoint": "models/multi_crop_pest/banana/best.pt",
   "dataset_version": "banana_pest_v1",

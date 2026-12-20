@@ -120,6 +120,11 @@ def load_advisory_engine() -> None:
         "./dataset/archive",
     )
 
+    if not os.path.isdir(dataset_dir):
+        logger.warning("Optional advisory dataset unavailable. Skipping index setup.")
+        _engine = None
+        return
+
     logger.info(
         "Loading AgroGPT engine from %s",
         dataset_dir,

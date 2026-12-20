@@ -1,7 +1,7 @@
 task: detect
 mode: train
 model: yolo11n.pt
-data: C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\pests\ip102_yolo\data.yaml
+data: data\pests\ip102_yolo\data.yaml
 epochs: 30
 time: null
 patience: 7
@@ -12,7 +12,7 @@ save_period: -1
 cache: false
 device: '0'
 workers: 0
-project: C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\models\pest_detector_v0_1
+project: models\pest_detector_v0_1
 name: yolo11n_ip102
 exist_ok: true
 pretrained: true
@@ -113,4 +113,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: tracktrack.yaml
-save_dir: C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\models\pest_detector_v0_1\yolo11n_ip102
+save_dir: models\pest_detector_v0_1\yolo11n_ip102

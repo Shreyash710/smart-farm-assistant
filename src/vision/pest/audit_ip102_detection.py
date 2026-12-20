@@ -12,7 +12,7 @@ import xml.etree.ElementTree as ET
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
 ZIP_PATH = Path(
-    r"C:\Users\shrey\Downloads\IP102_v1.1-20260828T143012Z-1-001.zip"
+    Path.home() / "Downloads" / "IP102_v1.1-20260828T143012Z-1-001.zip"
 )
 
 CLASSES_PATH = (

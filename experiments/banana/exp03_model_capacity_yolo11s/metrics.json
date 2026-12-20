@@ -1,7 +1,7 @@
 {
   "experiment": "exp03_model_capacity_yolo11s",
   "decision": "INVESTIGATE",
-  "checkpoint_identifier": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project.worktrees\\end-to-end-scan-contract-testing\\experiments\\banana\\exp03_model_capacity_yolo11s\\run\\yolo11s_640\\weights\\best.pt",
+  "checkpoint_identifier": "experiments\\banana\\exp03_model_capacity_yolo11s\\run\\yolo11s_640\\weights\\best.pt",
   "checkpoint_sha256": "beeb8594a510e5e025bcfc4bc92c5bcd8cf3e668181139027f40a4c307c76adc",
   "dataset_version": "banana_pest_v1",
   "test_images": 11,

@@ -1,5 +1,5 @@
 {
-  "image": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project\\data\\tomato\\splits\\test\\Tomato___Early_blight\\25cc64d3-0ea1-4082-9b2a-bcaee3056580___RS_Erly.B 9602.JPG",
+  "image": "data\\tomato\\splits\\test\\Tomato___Early_blight\\25cc64d3-0ea1-4082-9b2a-bcaee3056580___RS_Erly.B 9602.JPG",
   "crop": "tomato",
   "image_quality": {
     "acceptable": true,

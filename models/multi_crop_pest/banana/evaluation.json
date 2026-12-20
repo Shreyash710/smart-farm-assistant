@@ -20,6 +20,6 @@
     "precision": 0.7574840023414248,
     "recall": 0.4685246626852466
   },
-  "best_model": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project\\models\\multi_crop_pest\\banana\\best.pt",
-  "run_directory": "C:\\Users\\shrey\\Downloads\\SIH26180_project_scaffold\\sih26180_project\\runs\\banana_pest\\yolo11n_banana"
+  "best_model": "models\\multi_crop_pest\\banana\\best.pt",
+  "run_directory": "runs\\banana_pest\\yolo11n_banana"
 }

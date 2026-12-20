@@ -1,7 +1,7 @@
 task: detect
 mode: train
 model: models\pest_detector_v0_2\yolo11n_ip102_v2\weights\last.pt
-data: C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\data\pests\ip102_yolo_v2\data.yaml
+data: data\pests\ip102_yolo_v2\data.yaml
 epochs: 40
 time: null
 patience: 10
@@ -12,7 +12,7 @@ save_period: -1
 cache: false
 device: '0'
 workers: 0
-project: C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\models\pest_detector_v0_2
+project: models\pest_detector_v0_2
 name: yolo11n_ip102_v2
 exist_ok: true
 pretrained: true
@@ -113,4 +113,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: tracktrack.yaml
-save_dir: C:\Users\shrey\Downloads\SIH26180_project_scaffold\sih26180_project\models\pest_detector_v0_2\yolo11n_ip102_v2
+save_dir: models\pest_detector_v0_2\yolo11n_ip102_v2

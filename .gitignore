@@ -45,6 +45,7 @@ data/
 dataset/
 
 # Backups
+*_backup_before_*
 presentation_backup_*/
 frontend_backup_*/
 

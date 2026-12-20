@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import time
 from pathlib import Path
 
@@ -19,10 +20,7 @@ from vision.pest.small_object_evaluation import (
 
 
 CLASS_NAMES = ["Aphid", "Lacewing", "Leaf Caterpillar"]
-DATASET = Path(
-    r"C:\Users\shrey\Downloads\SIH26180_project_scaffold"
-    r"\sih26180_project_data_backup\banana_pest"
-)
+DATASET = Path(os.environ.get("BANANA_PEST_DATASET", "data/banana_pest"))
 CHECKPOINT = Path("models/multi_crop_pest/banana/best.pt")
 OUTPUT = Path("experiments/banana/exp06_adaptive_tiling")
 IOU_THRESHOLD = 0.5

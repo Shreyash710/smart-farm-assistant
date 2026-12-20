@@ -4,6 +4,10 @@
 
 **Smart India Hackathon — SIH26180**
 
+**Public checkout:** You can run the [two pest detectors](#bundled-detectors),
+the API, and the frontend. Full image scans require separate disease weights.
+All 13 registered crops currently lack those files in the public repository.
+
 ---
 
 ## 📌 Overview
@@ -201,7 +205,7 @@ flowchart TD
 # 📁 Project Structure
 
 ```text
-sih26180_project/
+smart-farm-assistant/
 │
 ├── configs/
 ├── docs/
@@ -245,7 +249,7 @@ cd smart-farm-assistant
 
 ## 2. Backend Setup
 
-Create a Python virtual environment:
+Use Python 3.12–3.14 in PowerShell from the repository root. Create an environment:
 
 ```powershell
 python -m venv .venv
@@ -260,15 +264,53 @@ Activate it:
 Install dependencies:
 
 ```powershell
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+python scripts/pest_demo.py
 ```
+
+The second command checks both SHA-256 digests locally. For a CPU-only
+PyTorch installation on Linux, install torch and torchvision from the
+PyTorch CPU wheel index before installing the requirements. The historical
+CUDA environment in [ML environment](docs/ML_ENVIRONMENT.md) is optional.
+
+### Bundled detectors
+
+Use a local photo in place of `leaf.jpg`. These commands run on CPU
+and print detections as JSON without requiring a disease model or API key.
+
+```powershell
+python scripts/pest_demo.py --model banana leaf.jpg
+python scripts/pest_demo.py --model ip102 leaf.jpg
+```
+
+The shared detector returns all 23 supported classes without crop filtering.
+If you need to restore a missing detector, save the matching file to the
+path below and run the checksum command again. Both files are named `best.pt`.
+
+| Direct download | Destination |
+| --- | --- |
+| [Banana](https://raw.githubusercontent.com/Shreyash710/smart-farm-assistant/main/models/multi_crop_pest/banana/best.pt) | `models/multi_crop_pest/banana/best.pt` |
+| [Shared IP102](https://raw.githubusercontent.com/Shreyash710/smart-farm-assistant/main/models/pest_detector_v0_2/yolo11n_ip102_v2/weights/best.pt) | `models/pest_detector_v0_2/yolo11n_ip102_v2/weights/best.pt` |
 
 ## 3. Run the Backend
 
 Keep both services on this computer. The API has no user authentication.
 Read [SECURITY.md](SECURITY.md) before sharing access or adding API keys.
 
-Start the FastAPI application using the project's backend entry point.
+In the activated environment:
+
+```powershell
+$env:PYTHONPATH = "$PWD\src"
+python -m uvicorn api.app:app --host 127.0.0.1 --port 8000
+```
+
+Check `GET /health` and `GET /crops/banana` in the API docs. A valid
+`POST /scan` request returns HTTP 503 when the crop's disease checkpoint
+is absent. See [crop_registry.py](src/vision/crop_registry.py) for paths
+to restore trusted local checkpoints. No public disease weights are available here.
+The optional legacy advisory engine uses `AGRO_DATASET_DIR` (default
+`dataset/archive`) and may require an embedding model. Keep any
+`GEMINI_API_KEY` on the backend.
 
 Backend:
 
@@ -284,7 +326,7 @@ http://127.0.0.1:8000/docs
 
 ## 4. Frontend Setup
 
-Use Node.js 22.12+ or a newer supported LTS release.
+Use Node.js 22.12+ or a newer supported LTS release in a second terminal at the repo root.
 
 ```powershell
 cd frontend
@@ -299,6 +341,23 @@ http://127.0.0.1:5173
 ```
 
 The Vite configuration proxies `/api/*` requests to the FastAPI backend.
+
+## 5. Tests
+
+From the repository root with the virtual environment active:
+
+```powershell
+$env:PYTHONPATH = "$PWD\src"
+python -m pip install -r requirements/test.txt
+python -m pytest -q tests
+npm --prefix frontend run typecheck
+npm --prefix frontend run build
+```
+
+[GitHub Actions](.github/workflows/ci.yml) checks pull requests and supports
+manual runs. A small generated dataset exercises annotation auditing. The
+original 265-image snapshot test runs when `data/banana_pest` exists or
+`BANANA_PEST_DATASET` points to a local copy containing train, valid and test.
 
 ---
 
@@ -447,7 +506,10 @@ Large datasets and development artifacts are intentionally excluded from the pub
 
 The `.gitignore` excludes datasets, local model binaries, Python environments, cache files, and development artifacts.
 
-Production model weights required by the application are included in the repository.
+The two bundled pest weights are tracked exceptions. Disease and nutrient
+checkpoints and the dedicated rice pest model are absent. Historical experiment
+hashes refer to the original files before training paths were removed from
+checkpoint metadata. The tensor data is unchanged.
 
 ---
 
@@ -539,13 +601,11 @@ IP102
 
 # 📄 License
 
-Add the project's intended license here before publishing if required.
-
-For example:
-
-```text
-MIT License
-```
+The original project code is licensed under the
+[GNU Affero General Public License version 3 only](LICENSE)
+(`AGPL-3.0-only`). Third-party libraries, datasets, images and model
+artifacts retain their respective terms. Review the terms of Ultralytics
+and the source datasets before redistributing models or training data.
 
 ---
 
