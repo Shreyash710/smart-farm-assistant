@@ -265,6 +265,9 @@ pip install -r requirements.txt
 
 ## 3. Run the Backend
 
+Keep both services on this computer. The API has no user authentication.
+Read [SECURITY.md](SECURITY.md) before sharing access or adding API keys.
+
 Start the FastAPI application using the project's backend entry point.
 
 Backend:
@@ -281,16 +284,18 @@ http://127.0.0.1:8000/docs
 
 ## 4. Frontend Setup
 
+Use Node.js 22.12+ or a newer supported LTS release.
+
 ```powershell
 cd frontend
-npm install
+npm ci
 npm run dev
 ```
 
 Frontend:
 
 ```text
-http://localhost:5173
+http://127.0.0.1:5173
 ```
 
 The Vite configuration proxies `/api/*` requests to the FastAPI backend.

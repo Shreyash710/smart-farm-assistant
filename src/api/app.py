@@ -15,6 +15,7 @@ from fastapi import (
     UploadFile,
 )
 from fastapi.middleware.cors import CORSMiddleware
+from api.security import FORMATS, LOCAL_ORIGINS, LocalRequestGuard, validate_image
 from pydantic import BaseModel
 from contracts.scan_result import ModelMetadata, ScanResult
 from model_registry import get_model_metadata
@@ -69,16 +70,11 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "http://localhost:3000",
-        "http://127.0.0.1:3000",
-    ],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_origins=LOCAL_ORIGINS,
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type"],
 )
+app.add_middleware(LocalRequestGuard)
 
 app.include_router(
     agro_gpt_router,
@@ -396,7 +392,7 @@ def crop_info(
 
             "path":
                 (
-                    str(path)
+                    Path(path).name
                     if path is not None
                     else None
                 ),
@@ -656,7 +652,7 @@ def history_database():
 
     return {
         "database":
-            database_path(),
+            Path(database_path()).name,
     }
 
 
@@ -793,15 +789,7 @@ async def scan_endpoint(
         image.filename
     ).suffix.lower()
 
-    allowed_extensions = {
-        ".jpg",
-        ".jpeg",
-        ".png",
-        ".bmp",
-        ".webp",
-    }
-
-    if extension not in allowed_extensions:
+    if extension not in FORMATS:
 
         raise HTTPException(
             status_code=400,
@@ -980,6 +968,7 @@ async def scan_endpoint(
     # TEMPORARY FILE
     # =====================================================
 
+    validate_image(image.file, extension)
     temp_path = None
 
     try:
@@ -1049,7 +1038,7 @@ async def scan_endpoint(
         )
 
         result["image"] = (
-            image.filename
+            Path(image.filename.replace("\\", "/")).name
         )
 
         result["sensor_source"] = (
@@ -1089,13 +1078,12 @@ async def scan_endpoint(
                 history_id
             )
 
-        except Exception as history_exc:
+        except Exception:
 
             # History should never make a
             # successful AI scan fail.
             result["history_warning"] = (
-                f"History logging failed: "
-                f"{history_exc}"
+                "History logging failed."
             )
 
 
@@ -1106,17 +1094,7 @@ async def scan_endpoint(
 
         raise HTTPException(
             status_code=503,
-            detail=str(exc),
-        ) from exc
-
-
-    except RuntimeError as exc:
-
-        raise HTTPException(
-            status_code=500,
-            detail=(
-                f"Scan failed: {exc}"
-            ),
+            detail="A required scan resource is unavailable.",
         ) from exc
 
 
@@ -1124,10 +1102,7 @@ async def scan_endpoint(
 
         raise HTTPException(
             status_code=500,
-            detail=(
-                f"Unexpected scan failure: "
-                f"{exc}"
-            ),
+            detail="Scan failed.",
         ) from exc
 
 

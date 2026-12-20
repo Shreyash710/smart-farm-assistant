@@ -23,7 +23,6 @@ import glob
 import hashlib
 import json
 import os
-import pickle
 from typing import Any, Dict, List, Optional
 
 try:
@@ -692,7 +691,7 @@ class AgroVectorStore:
             ),
             os.path.join(
                 CACHE_DIR,
-                f"docs_{fingerprint}.pkl",
+                f"docs_{fingerprint}.json",
             ),
         )
 
@@ -731,10 +730,10 @@ class AgroVectorStore:
 
             with open(
                 docs_path,
-                "rb",
+                "r", encoding="utf-8",
             ) as file:
 
-                self.docs = pickle.load(
+                self.docs = json.load(
                     file
                 )
 
@@ -785,10 +784,10 @@ class AgroVectorStore:
 
         with open(
             docs_path,
-            "wb",
+            "w", encoding="utf-8",
         ) as file:
 
-            pickle.dump(
+            json.dump(
                 self.docs,
                 file,
             )

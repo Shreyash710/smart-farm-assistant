@@ -236,7 +236,7 @@ def get_advisory(
         )
         raise HTTPException(
             status_code=500,
-            detail=f"Recommendation engine error: {exc}",
+            detail="Recommendation engine unavailable.",
         ) from exc
 
     try:
@@ -272,7 +272,7 @@ def get_advisory(
         )
         raise HTTPException(
             status_code=502,
-            detail=f"Gemini call failed: {exc}",
+            detail="Advisory provider unavailable.",
         ) from exc
 
     return AdvisoryResponse(

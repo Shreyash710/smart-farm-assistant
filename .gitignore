@@ -23,6 +23,17 @@ frontend/.vite/
 .env
 .env.*
 !.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.db-*
+*.sqlite*
+models/**/scans/
+models/**/batch_tests/
+models/**/evaluation/*.csv
 
 # Generated/cache files
 .agro_cache/
